@@ -23,7 +23,7 @@ def png_bytes(img: Image.Image, fmt: str = "PNG") -> bytes:
 
 @pytest.fixture
 def settings() -> Settings:
-    return Settings(_env_file=None, log_json=False, max_upload_bytes=200_000)
+    return Settings(_env_file=None, log_json=False, max_upload_bytes=200_000, game_model_path=None)
 
 
 @pytest.fixture

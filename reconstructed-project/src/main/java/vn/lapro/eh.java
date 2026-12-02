@@ -22,8 +22,8 @@ public final class eh {
             var3[var5++] = E[var9];
             var3[var5++] = E[var6];
             var3[var5] = var5 < var2 ? E[var7] : 61;
-            var3[var5] = var5 < var2 ? E[var8] : 61;
             var5++;
+            var3[var5] = var5 < var2 ? E[var8] : 61;
         }
 
         return var3;

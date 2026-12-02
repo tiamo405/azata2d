@@ -77,6 +77,33 @@ def dark_text(img, _=None):
     return cv2.bitwise_not(gray) if gray.mean() < 127 else gray
 
 
+def client_binarize(img, _=None):
+    """Binarize like the Avatar game client: pure white (or transparent, flattened to white) -> 255, anything else -> 0."""
+    white = (img == 255).all(axis=2) if img.ndim == 3 else img == 255
+    return np.where(white, 255, 0).astype(np.uint8)
+
+
+def remove_specks(img, min_area=None):
+    """Erase dark connected blobs smaller than `min_area` px (salt noise), painting them with the background.
+
+    Expects dark text on a light background, so run `dark_text` first.
+    """
+    gray = _gray(img)
+    mask = (gray < 128).astype(np.uint8)
+    n, labels, stats, _ = cv2.connectedComponentsWithStats(mask, connectivity=8)
+    small = np.flatnonzero(stats[:, cv2.CC_STAT_AREA] < int(min_area or 4))
+    small = small[small != 0]  # label 0 is the background
+    out = gray.copy()
+    out[np.isin(labels, small)] = 255
+    return out
+
+
+def pad(img, size=None):
+    """Add a white border; Tesseract misses glyphs that touch the image edge."""
+    s = int(size or 10)
+    return cv2.copyMakeBorder(_gray(img), s, s, s, s, cv2.BORDER_CONSTANT, value=255)
+
+
 def _morph(op):
     def step(img, ksize=None):
         kernel = np.ones((int(ksize or 2),) * 2, np.uint8)
@@ -98,6 +125,9 @@ STEPS: dict[str, Step] = {
     "adaptive_threshold": adaptive_threshold,
     "invert": invert,
     "dark_text": dark_text,
+    "client_binarize": client_binarize,
+    "remove_specks": remove_specks,
+    "pad": pad,
     "morph_open": _morph(cv2.MORPH_OPEN),
     "morph_close": _morph(cv2.MORPH_CLOSE),
     "dilate": _morph(cv2.MORPH_DILATE),

@@ -134,11 +134,62 @@ Pipeline tiền xử lý (`OCR_PREPROCESS_STEPS`) là danh sách bước cách n
 
 `grayscale`, `resize:<tỉ lệ>`, `denoise_median:<k>`, `denoise_gaussian:<k>`, `denoise_nlm:<h>`,
 `contrast_clahe:<clip>`, `contrast_stretch`, `otsu_threshold`, `fixed_threshold:<mức>`,
-`adaptive_threshold:<block>`, `invert`, `dark_text`, `morph_open:<k>`, `morph_close:<k>`, `dilate:<k>`, `erode:<k>`.
+`adaptive_threshold:<block>`, `invert`, `dark_text`, `client_binarize`, `remove_specks:<diện tích>`, `pad:<px>`, `morph_open:<k>`,
+`morph_close:<k>`, `dilate:<k>`, `erode:<k>`.
 
 Mặc định là `grayscale,denoise_median:3`, pipeline tốt nhất tính trung bình trong đánh giá. Ảnh nhỏ hoặc ít nhiễu
 thì `grayscale` tốt hơn. Các bước nhị phân hoá (Otsu/adaptive) làm kết quả kém đi với Tesseract 5. Chi tiết trong
 [ocr-evaluation.md](../docs/ocr-evaluation.md). Tên bước sai thì service dừng ngay khi khởi động.
+
+### Endpoint thay thế upxu.net: `POST /api/v1/decaptcha`
+
+Endpoint này nhận đúng request `deCaptcha` mà client game gửi upxu.net, và trả đúng format upxu trả về. Client chỉ
+cần đổi URL (`u3.DECAPTCHA_URL`).
+
+- **Request:** body là `Base64(AES-256-CBC(JSON))`, khoá tĩnh 32 ký tự trong JAR (`OCR_UPXU_KEY`), IV toàn 0, PKCS7.
+  JSON gồm `captchaText`: ảnh nhị phân theo hàng, `1` là điểm trắng/trong suốt, `0` là điểm khác; chiều rộng
+  `OCR_UPXU_WIDTH=100`. Các trường `userName`, `memory`, `platform`, `providerAndClientType` bị bỏ qua và không lưu.
+- **Response:** cùng kiểu mã hoá, nội dung `{"status":1,"captcha":"4851","message":""}`. Nếu đáp án không khớp
+  `OCR_UPXU_ANSWER_PATTERN` (mặc định `^\d{4}$`), trả `status 0`. Khi đó client hiện ảnh để người chơi tự nhập,
+  không gửi đáp án sai (game khoá tài khoản tạm thời nếu nhập sai nhiều lần).
+- Body không giải mã được hoặc `captchaText` sai định dạng: HTTP 400, body vẫn mã hoá với `status 0`.
+
+### Bộ nhận dạng captcha game (so khớp mẫu)
+
+`/api/v1/decaptcha` dùng model `models/game_captcha.npz` (`OCR_GAME_MODEL_PATH`) khi file tồn tại. Chỉ khi không có
+file này thì endpoint mới dùng Tesseract.
+
+Captcha game luôn có dạng 3 chữ số + 1 số viết bằng chữ, vẽ bằng một font bitmap cố định (2 màu, không khử răng
+cưa), lệch vị trí ngẫu nhiên và có khoảng 5% điểm ảnh nhiễu. Model lưu một mẫu nhị phân cho mỗi chữ số và mỗi từ,
+rồi tìm cách ghép (ký tự, vị trí) sao cho số điểm ảnh lệch so với captcha là ít nhất (beam search). Nếu số điểm lệch
+lớn hơn `OCR_GAME_MAX_MISMATCH=180`, endpoint trả `status 0` để người chơi tự nhập.
+
+Thu thêm mẫu và học lại:
+
+1. Đặt `OCR_UPXU_MODE=collect` và `OCR_UPXU_COLLECT_DIR=/app/collected`, rồi chạy Auto KC. Client không trả lời
+   captcha, game tự cấp captcha mới khoảng 10 giây một lần, ảnh được lưu vào `samples/collected/`.
+2. Gán nhãn vào `samples/game/labels.csv` (`file,shown,answer`, ví dụ `x.png,485một,4851`).
+3. Học lại model và xem kết quả kiểm định chéo:
+
+```bash
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/src -w /src captcha-ocr-service:latest python -m tools.train_game_captcha --cv 5
+```
+
+### Captcha game Avatar qua Tesseract (dự phòng, cấu hình trong `.env.example`)
+
+Captcha của game là ảnh 100×20, gồm chữ số trộn với số viết bằng chữ tiếng Việt, ví dụ `485một` có đáp án `4851`
+hoặc `28không` có đáp án `280`. Cấu hình:
+
+| Biến | Giá trị |
+|---|---|
+| `OCR_TESSERACT_LANG` | `vie` (image cài sẵn `tesseract-ocr-vie`) |
+| `OCR_TESSERACT_PSM` | `7` |
+| `OCR_CHAR_WHITELIST` | `0123456789abcghikmnstuyáíăảôốộ` (chữ số + các chữ cái của "không"…"chín") |
+| `OCR_PREPROCESS_STEPS` | `client_binarize,dark_text,remove_specks:4,resize:2,pad:10` (`client_binarize`: trắng/trong suốt → nền, còn lại → chữ, giống client game) |
+| `OCR_POSTPROCESS` | `vi_digits`: đổi từng cụm chữ sang chữ số gần nhất theo edit distance (OCR đọc `485nôt` vẫn ra `4851`) |
+
+API trả về `text` đã đổi sang chữ số. Gửi ảnh đúng kích thước gốc 100×20. Ảnh đã phóng to sẽ có đốm nhiễu lớn hơn
+ngưỡng của `remove_specks:4`. Kết quả đánh giá nằm trong [ocr-evaluation.md](../docs/ocr-evaluation.md#9-captcha-game-avatar-chữ-số--số-viết-bằng-chữ).
 
 Model riêng: đặt `*.traineddata` vào `models/`, cấu hình `OCR_TESSDATA_DIR=/app/models` và
 `OCR_TESSERACT_LANG=<tên model>`. Compose mount `./models` read-only. Khi đặt `OCR_TESSDATA_DIR`, Tesseract chỉ tìm
@@ -150,7 +201,8 @@ model trong thư mục đó, nên thư mục phải chứa đủ mọi model c�
 docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/samples:/app/samples" captcha-ocr-service:dev python -m tools.synthetic --out samples/synthetic/clean --count 200 --seed 1
 ```
 
-Tuỳ chọn: `--noise 0.6 --rotation 15 --blur 0.8 --length 6 --font-size 36 --width 200 --height 64 --fg 20 --bg 245`.
+Captcha kiểu game Avatar: thêm `--vi-game` (ảnh 100×20, nhãn là đáp án chữ số).
+Tuỳ chọn khác: `--noise 0.6 --rotation 15 --blur 0.8 --length 6 --font-size 36 --width 200 --height 64 --fg 20 --bg 245`.
 Mỗi thư mục gồm các file PNG và `labels.csv` (`file,text`).
 
 ```bash

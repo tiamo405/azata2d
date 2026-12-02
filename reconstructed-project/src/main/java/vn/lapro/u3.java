@@ -5,6 +5,8 @@ import javax.microedition.lcdui.Image;
 public class u3 implements hm {
     private _o P;
     private static long b_long;
+    // captcha-ocr-service endpoint, set by decaptcha.url in /config.properties (src/main/resources)
+    static final String DECAPTCHA_URL = AppConfig.url("decaptcha.url", "http://127.0.0.1:8800/api/v1/decaptcha");
 
     u3(_o var1) {
         this.P = var1;
@@ -63,7 +65,8 @@ public class u3 implements hm {
             }
 
             try {
-                new Thread(new ka(new dh("k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb").G(var15.toString()), "http://upxu.net", "deCaptcha", new vh(var1))).start();
+                // local captcha-ocr-service, same encrypted protocol as upxu.net deCaptcha
+                new Thread(new ka(new dh("k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb").G(var15.toString()), DECAPTCHA_URL, "deCaptcha", new vh(var1, var0))).start();
                 return true;
             } catch (Exception var11) {
                 var11.printStackTrace();

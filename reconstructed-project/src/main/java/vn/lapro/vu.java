@@ -59,7 +59,12 @@ public class vu implements hm {
     }
 
     public static boolean b(t6 var0, long var1) throws kd {
-        return var0.f("time") == var1;
+        try {
+            return var0.f("time") == var1;
+        } catch (kd var3) {
+            // server may send "time" missing/null/non-number: treat as mismatch so callers show their error message
+            return false;
+        }
     }
 
     public static void k(String var0, String var1, t6 var2, q4 var3) throws UnsupportedEncodingException, sf {

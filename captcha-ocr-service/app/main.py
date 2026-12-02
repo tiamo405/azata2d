@@ -3,6 +3,7 @@
 import logging
 import time
 import uuid
+from pathlib import Path
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
@@ -13,6 +14,8 @@ from app.core.config import Settings, get_settings
 from app.core.logging import setup_logging
 from app.services.image_processor import parse_pipeline
 from app.services.image_validator import FileTooLargeError, InvalidImageError, UnsupportedFormatError
+from app.services.game_captcha import GameCaptchaModel
+from app.services.postprocess import get_postprocessor
 from app.services.ocr_engine import OCREngine, OCREngineError, OCRTimeoutError, TesseractEngine
 
 log = logging.getLogger("app")
@@ -29,6 +32,9 @@ def create_app(settings: Settings | None = None, engine: OCREngine | None = None
     app = FastAPI(title=settings.app_name, version=settings.version, description="Self-hosted OCR service for text images.")
     app.state.settings = settings
     app.state.pipeline = parse_pipeline(settings.preprocess_steps)  # fail at startup on a bad pipeline
+    app.state.postprocess = get_postprocessor(settings.postprocess)
+    model_path = Path(settings.game_model_path) if settings.game_model_path else None
+    app.state.game_model = GameCaptchaModel.load(model_path) if model_path and model_path.is_file() else None
     app.state.engine = engine or TesseractEngine(settings)
     app.include_router(router)
 

@@ -59,6 +59,14 @@ public class v_ implements hm {
                         }
                     }
 
+                    if (var3.indexOf("pin chính xác") != -1 || var3.indexOf("pin không chính xác") != -1) {
+                        System.out.println("[OCR] verdict=" + var3);
+                        if (var3.indexOf("pin không chính xác") != -1) {
+                            // wrong answers get the account locked for a while: stop auto-solving, let the player type
+                            GameMidlet.a_m6.kz_boolean = true;
+                        }
+                    }
+
                     if (var3.indexOf("pin chính xác") != -1 && GameMidlet.a_int == 3 && r.V) {
                         vo.e();
                         sx.D().Y();

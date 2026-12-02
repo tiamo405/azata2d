@@ -48,3 +48,16 @@ def test_evaluate_cli_writes_reports(tmp_path):
     main(["--samples", "2", "--workers", "1", "--conditions", "clean", "--pipelines", "gray_otsu", "--out", str(tmp_path)])
     data = json.loads((tmp_path / "evaluation.json").read_text())
     assert data["results"][0]["samples"] == 2 and "Full-string" in (tmp_path / "evaluation.md").read_text()
+
+
+def test_vi_game_generator(tmp_path):
+    import csv
+
+    from tools.synthetic import find_fonts, generate, Style
+
+    labels = generate(tmp_path, 5, 3, 6, Style(), find_fonts(), vi_game=True)
+    rows = list(csv.DictReader(labels.open()))
+    assert len(rows) == 5 and all(r["text"].isdigit() and 3 <= len(r["text"]) <= 4 for r in rows)
+    from PIL import Image
+
+    assert Image.open(tmp_path / rows[0]["file"]).size == (100, 20)

@@ -1,6 +1,9 @@
 > **Đã hoàn tác (2026-12-02):** theo yêu cầu, toàn bộ thay đổi Java bên dưới (gỡ `deCaptcha`, `config.conf`/`AppConfig`)
 > đã được trả về bản gốc từ `reconstructed-project/analysis/auto-src/`. Source hiện tại giống bản gốc, vẫn gọi `http://upxu.net`.
 > Tài liệu này và `java-client-decaptcha-removal.patch` chỉ còn giá trị tham khảo.
+>
+> **Đang có hiệu lực:** mục cuối "Giải captcha bằng captcha-ocr-service (thay upxu.net)". Client giờ gửi `deCaptcha`
+> tới captcha-ocr-service, với địa chỉ lấy từ `config.properties`.
 
 # Thay đổi Java client: gỡ `deCaptcha` (upxu.net)
 
@@ -87,3 +90,37 @@ Rollback: xoá `AppConfig.java` và `config.conf`, rồi chép lại 6 file gố
 ```bash
 cd reconstructed-project && rm src/main/java/vn/lapro/AppConfig.java src/main/resources/config.conf && cp analysis/auto-src/vn/lapro/{GameMidlet,vu,to,eg,vv,_t}.java src/main/java/vn/lapro/ && ./build.sh
 ```
+
+## Giải captcha bằng captcha-ocr-service (thay upxu.net)
+
+Client gửi request `deCaptcha` như cũ (`u3 → ka → vh`, cùng giao thức mã hoá), nhưng gửi tới captcha-ocr-service
+thay vì `http://upxu.net`.
+
+**Cấu hình địa chỉ API:** file [`config.properties`](../reconstructed-project/src/main/resources/config.properties),
+được đóng gói ở gốc JAR là `/config.properties`:
+
+```properties
+decaptcha.url=http://127.0.0.1:8800/api/v1/decaptcha
+```
+
+- Sửa trong source rồi build lại: `reconstructed-project/build.sh`.
+- Hoặc sửa thẳng trong JAR đã build, không cần build lại:
+
+```bash
+jar uf AvatarLAPRO.jar config.properties
+```
+
+- URL phải bắt đầu bằng `http://` hoặc `https://`. Nếu thiếu file hoặc giá trị không hợp lệ, client dùng mặc định
+  `http://127.0.0.1:8800/api/v1/decaptcha` (`AppConfig.java`, `u3.java`).
+- Client đọc file một lần khi gửi captcha đầu tiên, nên sửa xong phải khởi động lại game.
+
+**Các file liên quan:**
+
+| File | Thay đổi |
+|---|---|
+| `AppConfig.java` | Mới: đọc `key=value` từ `/config.properties` |
+| `u3.java` | Lấy URL từ `decaptcha.url` |
+| `vh.java` | Hiện ảnh captcha khi không giải được (`status 0`) hoặc lỗi kết nối; `status 2` (chế độ thu mẫu) thì không làm gì |
+| `v_.java` | In `[OCR] verdict=...`; khi game báo "Mã pin không chính xác" thì chuyển sang nhập tay (`kz_boolean = true`) |
+| `eh.java` | Sửa lỗi decompile của Base64 (trước đây mọi request upxu đều hỏng) |
+| `vu.java`, `vl.java` | Không crash khi trường `time` trong response thiếu hoặc không phải số |
