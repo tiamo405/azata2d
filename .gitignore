@@ -3,3 +3,9 @@ reconstructed-project/build/*
 reconstructed-project/target/*
 *.csv
 *.png
+# captcha datasets and test images are needed by tests and for retraining the model
+!captcha-ocr-service/samples/game/*.png
+!captcha-ocr-service/samples/game/labels.csv
+!captcha-ocr-service/samples/real/*.png
+!captcha-ocr-service/samples/real/labels.csv
+!captcha-ocr-service/tests/data/*.png
