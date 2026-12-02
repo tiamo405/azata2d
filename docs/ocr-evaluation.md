@@ -164,3 +164,86 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD":/src -w /src captcha-ocr-se
 
 Thêm hoặc sửa điều kiện và pipeline trong `CONDITIONS` / `PIPELINES` của `tools/evaluate.py`. Dùng
 `--conditions` / `--pipelines` để chạy một phần.
+
+## 9. Captcha game Avatar: chữ số + số viết bằng chữ
+
+Đánh giá thêm ngày 2026-12-02, sau khi thử với một captcha thật bắt được từ client game.
+
+**Mẫu thật:** client nhị phân hoá ảnh trước khi gửi lên upxu.net (`u3.java`). Mình dựng lại ảnh 100×20 từ request đó.
+Ảnh ghi `485một`, upxu.net trả `4851`. Mẫu này được lưu tại `captcha-ocr-service/tests/data/vi_game_4851.png`.
+Với cấu hình cũ (`eng`, whitelist `A–Z0–9`), API đọc ra `48S0`. Tesseract tiếng Anh không có dấu, và whitelist
+không cho phép chữ thường, nên không thể đọc ra chữ số viết bằng chữ.
+
+**Dữ liệu tổng hợp:** `tools.synthetic --vi-game` sinh ảnh 100×20, chữ DejaVu Sans Bold, 2–3 chữ số cộng một số viết
+bằng chữ (thường ở cuối), thêm khoảng 36 đốm 1–3 px, rồi nhị phân hoá giống client. Font của game khác font này.
+
+**Chọn cấu hình** (300 mẫu, seed `vi:0..299`; sau `vi_digits`, khớp chính xác cả chuỗi):
+
+| Pipeline | lang | psm | whitelist | Tổng hợp | Mẫu thật |
+|---|---|---|---|---|---|
+| `…remove_specks:4,resize:3,denoise_median:3,pad:10` | vie | 7 | có | 87,0% | sai |
+| **`grayscale,dark_text,remove_specks:4,resize:2,pad:10`** | **vie** | **7** | **có** | **85,3%** | **đúng** |
+| `…remove_specks:4,resize:3,pad:10` | vie | 7 | có | 84,7% | sai |
+| `…resize:2` (không whitelist) | vie | 7 | không | 82,0% | đúng |
+
+Model `eng` không lọt vào top 20. Không có `remove_specks`, Tesseract đọc mẫu thật rất sai (ví dụ `3mốt`, `18giốt`).
+Chọn cấu hình in đậm vì đây là cấu hình tốt nhất đọc đúng mẫu thật.
+
+**Kiểm tra đầu cuối qua HTTP** (Docker Compose, 200 mẫu mới với seed 99, khác bộ dùng để chọn cấu hình):
+178/200 khớp chính xác (89%), khoảng 70–90 ms mỗi request. Lỗi chủ yếu là mất hoặc thừa một chữ số (`973→73`,
+`0554→05854`).
+
+**Giới hạn:** chỉ có **1 mẫu thật**. Độ chính xác trên captcha thật của game chưa đo được, và có thể khác 89%
+vì font và kiểu nhiễu khác. Muốn đo đúng thì cần thu thêm mẫu thật kèm đáp án, ví dụ ghi lại các cặp
+request/response `deCaptcha` qua proxy.
+
+### 9.1. Chạy thật trong game (client gửi ảnh gốc tới API local)
+
+Client reconstructed gửi ảnh PNG gốc tới `http://127.0.0.1:8800/api/v1/ocr` thay cho upxu.net (`OcrCaptcha.java`).
+Chạy Auto KC thu được 9 captcha thật. Ảnh và nhãn (gán bằng mắt) nằm trong `captcha-ocr-service/samples/real/`.
+
+- Pipeline `client_binarize,dark_text,remove_specks:4,resize:2,pad:10`: **0/9 bị game chấp nhận**, và tài khoản
+  bị **khoá tạm** vì nhập sai liên tiếp. Chấm lại offline cũng chỉ đúng 1/9.
+- Thử offline 60 tổ hợp (Otsu / ngưỡng cố định / phóng x2–x4 / median; psm 7, 8, 13; có/không whitelist):
+  tốt nhất chỉ **2/9**.
+- Lý do: ảnh thật có chữ xanh đậm với viền khử răng cưa, font đậm, các ký tự chạm hoặc đè nhau. Tesseract đọc
+  dính chữ số hoặc mất cả cụm (`454năm` → `455`, `202sáu` → `06`). Ảnh nhị phân hoá dựng lại từ request upxu
+  và captcha tổng hợp đều không giống ảnh gốc, nên con số 89% ở trên **không áp dụng cho game**.
+- Mọi captcha thật đã thấy (10/10) đều có dạng **3 chữ số + 1 số viết bằng chữ**, nên đáp án luôn là 4 chữ số.
+
+Client hiện có hai lớp an toàn: chỉ tự gửi khi OCR trả đúng 4 chữ số, và chuyển sang nhập tay ngay khi game báo
+"Mã pin không chính xác". Muốn tự giải được thì cần một bộ nhận dạng riêng cho font của game (template hoặc mô hình
+nhỏ), huấn luyện trên vài trăm captcha thật đã gán nhãn.
+
+### 9.2. Endpoint tương thích upxu.net
+
+Client gửi đúng request `deCaptcha` như với upxu.net, chỉ đổi URL sang `http://127.0.0.1:8800/api/v1/decaptcha`.
+
+- Gửi nguyên văn request thật mà client từng gửi upxu.net: API trả `4851`, trùng đáp án upxu. Client giải mã được
+  response bằng `dh`.
+- 9 captcha thật, nhị phân hoá đúng như `u3.m()`: 1 đúng (`2144`), 1 sai nhưng vẫn gửi (`4462` thay vì `4492`),
+  7 trả `status 0` để người chơi tự nhập. Cùng đầu vào thì độ chính xác vẫn do bộ nhận dạng quyết định.
+
+## 10. Bộ nhận dạng riêng cho captcha game (so khớp mẫu)
+
+Thay Tesseract cho `/api/v1/decaptcha` (`app/services/game_captcha.py`, `tools/train_game_captcha.py`).
+
+**Vì sao:** ảnh captcha gốc chỉ có 2 màu (xanh `(6,81,94)` và trong suốt), không khử răng cưa. Mỗi ký tự giống
+nhau luôn có cùng hình dạng điểm ảnh, chỉ khác vị trí. Chữ số có bước 12 px và hơi đè lên nhau, có khoảng 5% điểm
+ảnh nhiễu. Không có font nào trên máy khớp (IoU tốt nhất 0,55), nên mẫu chữ được học trực tiếp từ ảnh thật.
+
+**Dữ liệu:** 221 captcha thật thu bằng chế độ `collect` (Auto KC, không gửi đáp án nào), gán nhãn bằng mắt, lưu tại
+`captcha-ocr-service/samples/game/`. Mỗi từ có 13–30 mẫu, mỗi chữ số xuất hiện 47–78 lần.
+
+**Kết quả:**
+
+| Kiểm tra | Kết quả |
+|---|---|
+| Kiểm định chéo 5 phần trên 221 ảnh | **220/221 = 99,5%**. Ảnh đúng lệch tối đa 170 điểm ảnh; ảnh sai duy nhất (`1953`→`4953`) lệch 186 |
+| 9 ảnh thật độc lập (`samples/real`, không dùng để học) | **9/9** |
+| Request thật client từng gửi upxu.net | `4851`, trùng đáp án upxu |
+| Thời gian qua HTTP | khoảng 0,25 s mỗi request |
+
+Ngưỡng `game_max_mismatch=180`: trên dữ liệu kiểm định chéo, ngưỡng này chặn được đáp án sai duy nhất và giữ lại
+mọi đáp án đúng. So với Tesseract (2/9 ảnh thật), đây là bước nhảy lớn. Giới hạn: kết quả mới đo trên 230 ảnh của
+một phiên chơi. Nếu game đổi font hoặc kiểu nhiễu thì phải thu mẫu và học lại.

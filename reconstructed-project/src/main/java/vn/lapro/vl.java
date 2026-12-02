@@ -10,7 +10,7 @@ final class vl implements q4 {
     public final void T(String var1) {
         try {
             t6 var8;
-            if ((var8 = new t6(new dh(tv.j("_getAvData")).H(var1))).f("time") != this.D) {
+            if (!vu.b(var8 = new t6(new dh(tv.j("_getAvData")).H(var1)), this.D)) {
                 vo.I("Có lỗi xảy ra!");
             } else {
                 qk var3 = var8.V("english");

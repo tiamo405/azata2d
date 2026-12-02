@@ -1,3 +1,5 @@
 .github
 reconstructed-project/build/*
 reconstructed-project/target/*
+*.csv
+*.png

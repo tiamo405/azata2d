@@ -11,6 +11,7 @@ services:
       - "${OCR_HOST_PORT:-8800}:8800"
     volumes:
       - ./models:/app/models:ro   # custom *.traineddata; enable with OCR_TESSDATA_DIR=/app/models
+      - ./samples/collected:/app/collected   # captchas saved when OCR_UPXU_COLLECT_DIR=/app/collected
     restart: unless-stopped
     read_only: true
     tmpfs:
