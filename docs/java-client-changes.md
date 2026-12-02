@@ -1,3 +1,7 @@
+> **Đã hoàn tác (2026-12-02):** theo yêu cầu, toàn bộ thay đổi Java bên dưới (gỡ `deCaptcha`, `config.conf`/`AppConfig`)
+> đã được trả về bản gốc từ `reconstructed-project/analysis/auto-src/`. Source hiện tại giống bản gốc, vẫn gọi `http://upxu.net`.
+> Tài liệu này và `java-client-decaptcha-removal.patch` chỉ còn giá trị tham khảo.
+
 # Thay đổi Java client: gỡ `deCaptcha` (upxu.net)
 
 Ngày: 2026-12-02. Phạm vi đã chốt: **chỉ gỡ endpoint `deCaptcha`**. Các endpoint `upxu.net` khác

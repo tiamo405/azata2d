@@ -21,30 +21,13 @@ import javax.microedition.lcdui.Display;
 import javax.microedition.midlet.MIDlet;
 
 public class GameMidlet extends MIDlet {
-    // Fallback server list and srvips URLs come from /config.conf (see AppConfig); built-in values are the originals.
-    public static String[][][] a_StringArr3;
-    public static String[][][] b_StringArr3;
-    public static int[][][] a_intArr3;
+    public static String[][][] a_StringArr3 = new String[][][]{{{"Xu So Dieu Ky", "Thanh Pho Hoan My", "Thanh Pho Dieu Ky"}}};
+    public static String[][][] b_StringArr3 = new String[][][]{{{"112.213.85.102", "112.213.85.101"}}};
+    public static int[][][] a_intArr3 = new int[][][]{{{19128, 19128}}};
     public static String[][] a_StringArr2 = new String[][]{
-        AppConfig.list("srvips.vn", new String[]{"http://teamobi.com/srvips/avatar2.txt", "http://trochoididong.us/srvips/avatar_C.txt"}),
-        AppConfig.list("srvips.inter", new String[]{"http://teamobi.com/srvips/avatarinterd2.txt", "http://trochoididong.us/srvips/avatarinter_C.txt"})
+        {"http://teamobi.com/srvips/avatar2.txt", "http://trochoididong.us/srvips/avatar_C.txt"},
+        {"http://teamobi.com/srvips/avatarinterd2.txt", "http://trochoididong.us/srvips/avatarinter_C.txt"}
     };
-
-    static {
-        String[] names = AppConfig.list("game.server.names", null);
-        String[] hosts = AppConfig.list("game.server.hosts", null);
-        int[] ports = AppConfig.ints("game.server.ports", null);
-        // The client indexes names[i + 1], hosts[i] and ports[i] together, so mismatched lists would crash it.
-        if (names == null || hosts == null || ports == null || hosts.length == 0
-            || hosts.length != ports.length || names.length != hosts.length + 1) {
-            names = new String[]{"Xu So Dieu Ky", "Thanh Pho Hoan My", "Thanh Pho Dieu Ky"};
-            hosts = new String[]{"112.213.85.102", "112.213.85.101"};
-            ports = new int[]{19128, 19128};
-        }
-        a_StringArr3 = new String[][][]{{names}};
-        b_StringArr3 = new String[][][]{{hosts}};
-        a_intArr3 = new int[][][]{{ports}};
-    }
     public static int a_int;
     public static byte a_byte = -1;
     public static String a_String;

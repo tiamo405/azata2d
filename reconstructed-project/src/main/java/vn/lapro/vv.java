@@ -64,7 +64,7 @@ final class vv implements Runnable {
                 var3.g("newItems", var15);
                 var3.G(1);
                 vo.D();
-                new Thread(new ka(var3.toString(), AppConfig.get("ezway.generate.url", "https://img.ezway.mobi/api/generate"), "generateImage", new qw(var2))).start();
+                new Thread(new ka(var3.toString(), "https://img.ezway.mobi/api/generate", "generateImage", new qw(var2))).start();
             } catch (kd var11) {
                 var11.printStackTrace();
                 return;

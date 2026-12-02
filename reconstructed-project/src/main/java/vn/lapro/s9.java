@@ -839,7 +839,12 @@ public final class s9 extends el implements vz {
                     }
 
                     if (var196 != null) {
-                        vo.J.U(Image.createImage(var196, 0, var196.length));
+                        Image var240;
+                        if (u3.m(var240 = Image.createImage(var196, 0, var196.length), var220)) {
+                            return;
+                        }
+
+                        vo.J.U(var240);
                     }
 
                     return;

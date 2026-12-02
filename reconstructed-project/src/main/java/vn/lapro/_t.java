@@ -178,11 +178,11 @@ public final class _t extends _j {
                 _v.i__v().P();
                 return;
             case 6:
-                GameMidlet.a_void(AppConfig.get("teamobi.faq.url", "http://wap.teamobi.com/faqs.php?provider=") + GameMidlet.a_byte);
+                GameMidlet.a_void("http://wap.teamobi.com/faqs.php?provider=" + GameMidlet.a_byte);
                 return;
             case 7:
                 GameMidlet.a_void(
-                    AppConfig.get("teamobi.checkupdate.url", "http://wap.teamobi.com?info=checkupdate&game=8&version=2.5.8&provider=") + GameMidlet.a_byte + "&agent=" + GameMidlet.a_String
+                    "http://wap.teamobi.com?info=checkupdate&game=8&version=2.5.8&provider=" + GameMidlet.a_byte + "&agent=" + GameMidlet.a_String
                 );
                 return;
             case 8:
@@ -361,7 +361,7 @@ public final class _t extends _j {
             case 52:
                 return;
             case 53:
-                GameMidlet.a_void(AppConfig.get("teamobi.terms.url", "http://teamobi.com/dieukhoan.htm"));
+                GameMidlet.a_void("http://teamobi.com/dieukhoan.htm");
                 return;
             case 54:
                 GameMidlet.a();

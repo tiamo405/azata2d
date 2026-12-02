@@ -92,7 +92,7 @@ public final class m6 extends m8 {
     public int y_int = 0;
     public ta x_ta;
     public boolean C;
-    public boolean kz_boolean = true; // manual-captcha mode: deCaptcha (upxu.net) removed, was set only on solver failure
+    public boolean kz_boolean;
     public boolean kK;
     public int[] B;
 

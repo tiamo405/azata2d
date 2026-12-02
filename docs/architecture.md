@@ -1,5 +1,8 @@
 # Kiến trúc hệ thống mới
 
+> **Cập nhật 2026-12-02:** thay đổi trên Java client đã được hoàn tác. Client hiện giữ nguyên code gốc (kể cả `deCaptcha` gọi
+> `http://upxu.net`). Phần mô tả Java client bên dưới phản ánh trạng thái trước khi hoàn tác. OCR service không đổi và vẫn độc lập.
+
 ## 1. Tổng quan
 
 Hai thành phần **tách biệt hoàn toàn**, không gọi nhau:

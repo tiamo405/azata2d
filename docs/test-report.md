@@ -60,6 +60,8 @@ Benchmark HTTP trên compose: [ocr-evaluation.md §5](ocr-evaluation.md#5-độ-
 
 ## 3. Java client
 
+> Các kiểm thử dưới đây chạy trên bản đã sửa. Bản sửa sau đó đã được hoàn tác về code gốc; code gốc build lại OK (`0 errors`).
+
 | Kiểm tra | Lệnh | Kết quả |
 |---|---|---|
 | Biên dịch sau khi gỡ `deCaptcha` | `reconstructed-project/build.sh` | OK, tạo `build/AvatarLAPRO.jar` |

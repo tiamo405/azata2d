@@ -181,7 +181,7 @@ gói giải captcha trên `upxu.net`. Sau khi gỡ `deCaptcha` thì vô nghĩa, 
 
 ## 9. Câu hỏi mở trước khi sang Giai đoạn 2/7
 
-1. ~~Phạm vi gỡ `upxu.net`~~ — **Đã chốt (2026-12-02): chỉ gỡ `deCaptcha`.** Đã thực hiện, xem
+1. ~~Phạm vi gỡ `upxu.net`~~ — **Đã chốt (2026-12-02): chỉ gỡ `deCaptcha`.** Đã thực hiện, sau đó **đã hoàn tác** theo yêu cầu, xem
    [java-client-changes.md](java-client-changes.md).
 2. JAR nguồn: xác nhận repo này (`Avatar_LAPRO_origin.jar`) là bản cần sửa, hay cần decompile
    `avatar_angelchip_build11_onlyFishing.jar`.

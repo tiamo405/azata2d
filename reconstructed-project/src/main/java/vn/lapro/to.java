@@ -11,7 +11,7 @@ public final class to {
         dh var0 = new dh("k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb");
 
         try {
-            new Thread(new ka("get", AppConfig.upxu("getDefaultData"), "getDefaultData", new sy(var0))).start();
+            new Thread(new ka("get", "http://upxu.net", "getDefaultData", new sy(var0))).start();
         } catch (Exception var1) {
             var1.printStackTrace();
         }

@@ -83,7 +83,7 @@ public final class eg {
         }
 
         try {
-            new Thread(new ka(new dh(tv.j("_saveAvData")).G(var3.toString()), AppConfig.upxu("saveAvData"), "saveAvData", new l7())).start();
+            new Thread(new ka(new dh(tv.j("_saveAvData")).G(var3.toString()), "http://upxu.net", "saveAvData", new l7())).start();
         } catch (Exception var6) {
         }
     }
@@ -106,7 +106,7 @@ public final class eg {
             }
 
             try {
-                new Thread(new ka(new dh(tv.j("_getAvData")).G(var0.toString()), AppConfig.upxu("getAvData"), "getAvData", new vl(var1))).start();
+                new Thread(new ka(new dh(tv.j("_getAvData")).G(var0.toString()), "http://upxu.net", "getAvData", new vl(var1))).start();
                 return;
             } catch (Exception var5) {
                 vo.I("Có lỗi xảy ra!");

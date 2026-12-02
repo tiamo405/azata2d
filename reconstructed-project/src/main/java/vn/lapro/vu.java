@@ -64,7 +64,7 @@ public class vu implements hm {
 
     public static void k(String var0, String var1, t6 var2, q4 var3) throws UnsupportedEncodingException, sf {
         var0 = new dh(tv.j(var0)).G(var2.toString());
-        new Thread(new ka(var0, AppConfig.upxu(var1), var1, var3)).start();
+        new Thread(new ka(var0, "http://upxu.net", var1, var3)).start();
     }
 
     private static kd a(kd var0) {
