@@ -1,0 +1,26 @@
+0	Đang mở cược
+1	(Còn
+2	Thắng cuộc:
+3	Tổng:
+4	Thắng cuộc:
+5	Đang cho đặt
+6	Xỉu
+7	chiến thắng được
+8	Xỉu
+9	hoàn trả
+10	 ván, đã dừng.
+11	Thời gian còn lại
+12	thua
+13	cân bằng
+14	Tổng:
+15	Bạn đã đặt cược
+16	Auto Tài Xỉu: đạt mục tiêu lãi, đã dừng.
+17	vào
+18	Tài
+19	Auto Tài Xỉu: đủ 
+20	ván gần nhất
+21	Tài
+22	 ván liên tiếp, đã dừng.
+23	Lịch sử
+24	Chúc mừng bạn đã đặt cược
+25	Auto Tài Xỉu: thua 

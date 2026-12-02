@@ -1,0 +1,2 @@
+0	Bạn phải nhập nhỏ hơn số ô đất hiện đang có
+1	Bạn phải nhập vào một số

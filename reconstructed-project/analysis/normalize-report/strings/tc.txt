@@ -1,0 +1,4 @@
+0	text
+1	delay
+2	/n
+3	autochat

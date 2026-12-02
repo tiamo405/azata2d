@@ -1,0 +1,49 @@
+0	Username: 
+1	Tài khoản của bạn chưa được đăng kí liên kết với một tài khoản Team. Bạn sẽ mất tài khoản đang chơi nếu tiếp tục. Bạn có muốn tiếp tục ?
+2	LAPRO
+3	Tài khoản của bạn chưa được đăng kí liên kết với một tài khoản Team. Bạn sẽ mất tài khoản đang chơi nếu tiếp tục. Bạn có muốn tiếp tục ?
+4	avlogin
+5	   
+6	http://wap.teamobi.com?info=checkupdate&game=8&version=2.5.8&provider=
+7	http://teamobi.com/dieukhoan.htm
+8	    
+9	Chơi mới
+10	Chơi tiếp
+11	avatarSV
+12	Chơi mới
+13	Tùy chọn
+14	avatarSV
+15	19006610
+16	123123
+17	Hotline: 
+18	Thêm tài khoản này
+19	Kiểm tra xem tài khoản có ai đăng ký chưa!
+20	About
+21	http://wap.teamobi.com/faqs.php?provider=
+22	Đổi tài khoản
+23	login: 
+24	Tài khoản đã tồn tại.
+25	Đổi tài khoản
+26	Số di động
+27	tel:
+28	hoặc email:
+29	Bạn nên điền chính xác số di động hoặc email. Khi quên mật khẩu, bạn sẽ dùng nó để lấy lại. Bạn có chắc chắn đã điền số di động / email đúng chưa?
+30	/lgyeah.png
+31	Chơi tiếp
+32	2.5.8
+33	clickNewGame: 
+34	avlogin
+35	Đã lưu tài khoản thành công.
+36	Chuyển tài khoản
+37	Check
+38	onLoginNewGame: 
+39	, 
+40	Kiểm tra đăng ký
+41	    
+42	Bạn chưa nhập tài khoản hoặc mật khẩu.
+43	LAPRO
+44	2.5.8
+45	&agent=
+46	/l.png
+47	, 
+48	/main.av

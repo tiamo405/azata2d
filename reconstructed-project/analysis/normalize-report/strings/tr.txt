@@ -1,0 +1,22 @@
+0	label
+1	 - KCX: 
+2	Hồ cá: 
+3	 - LV: 
+4	xu - 
+5	Chuồng trại: 
+6	L - 
+7	LK
+8	Xu kiếm được: 
+9	Số câu đúng: 
+10	: 
+11	Farming: 
+12	 + 
+13	counter
+14	Số dư : 
+15	Avatar MOD - LAPRO Community
+16	Số lần quay: 
+17	Tài khoản: 
+18	Cá mập: 
+19	number
+20	Số câu đúng: 
+21	Số cá: 

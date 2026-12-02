@@ -1,0 +1,37 @@
+0	platform
+1	) vào từ điển tiếng 
+2	_getAvData
+3	vietnam
+4	providerAndClientType
+5	http://upxu.net
+6	avatarAV
+7	english
+8	http://upxu.net
+9	_saveAvData
+10	Anh
+11	) vào từ điển tiếng 
+12	Anh
+13	Đã thêm (
+14	vietnam
+15	co.giao
+16	...
+17	Đáp án
+18	type
+19	memory
+20	Việt
+21	time
+22	answer
+23	Có lỗi xảy ra!
+24	getAvData
+25	microedition.platform
+26	microedition.platform
+27	tieng.anh
+28	english
+29	Đã cập nhật (
+30	Đang lấy dữ liệu từ điển..
+31	null
+32	time
+33	tieng.viet
+34	Việt
+35	saveAvData
+36	question

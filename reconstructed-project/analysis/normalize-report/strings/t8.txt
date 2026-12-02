@@ -1,0 +1,17 @@
+0	Phiên #
+1	Ván
+2	Tài
+3	Xỉu
+4	Kết Quả
+5	Trạng thái
+6	Bạn đã đặt
+7	, 
+8	Tài:
+9	Xỉu:
+10	Trạng thái ván chơi
+11	Tài
+12	 điểm
+13	cmd -24: 
+14	Xỉu
+15	Trạng thái ván chơi
+16	Kết quả

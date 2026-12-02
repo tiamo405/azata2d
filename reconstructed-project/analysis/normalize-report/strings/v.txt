@@ -1,0 +1,15 @@
+0	spinMode
+1	spinAngle
+2	1 góc
+3	Cài đặt quay số
+4	maxSpins
+5	delayWheel
+6	spinAngle
+7	Ngẫu nhiên
+8	Tuyến tính
+9	ms
+10	Góc quay
+11	Số lần quay
+12	Đã lưu cài đặt
+13	Chế độ quay
+14	Delay

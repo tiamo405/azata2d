@@ -1,0 +1,9 @@
+0	st
+1	/dialLucky.av
+2	Chức năng auto kim cương chỉ kích hoạt được ở city map (chỗ đổi mật khẩu), button treo game
+3	KCX: 
+4	Combo x
+5	Bán đá ngay
+6	Auto kim cương
+7	 - NHB: 
+8	Rương đã đầy

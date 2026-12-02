@@ -1,0 +1,4 @@
+0	delayWheel
+1	maxSpins
+2	spinMode
+3	spinAngle

@@ -1,0 +1,150 @@
+diff -ruN orig/vn/lapro/m6.java new/vn/lapro/m6.java
+--- orig/reconstructed-project/src/main/java/vn/lapro/m6.java	2026-12-02 08:53:36.219708788 +0700
++++ new/reconstructed-project/src/main/java/vn/lapro/m6.java	2026-12-02 08:54:26.976541897 +0700
+@@ -92,7 +92,7 @@
+     public int y_int = 0;
+     public ta x_ta;
+     public boolean C;
+-    public boolean kz_boolean;
++    public boolean kz_boolean = true; // manual-captcha mode: deCaptcha (upxu.net) removed, was set only on solver failure
+     public boolean kK;
+     public int[] B;
+ 
+diff -ruN orig/vn/lapro/s9.java new/vn/lapro/s9.java
+--- orig/reconstructed-project/src/main/java/vn/lapro/s9.java	2026-12-02 08:53:36.219708788 +0700
++++ new/reconstructed-project/src/main/java/vn/lapro/s9.java	2026-12-02 08:54:26.975541937 +0700
+@@ -839,12 +839,7 @@
+                     }
+ 
+                     if (var196 != null) {
+-                        Image var240;
+-                        if (u3.m(var240 = Image.createImage(var196, 0, var196.length), var220)) {
+-                            return;
+-                        }
+-
+-                        vo.J.U(var240);
++                        vo.J.U(Image.createImage(var196, 0, var196.length));
+                     }
+ 
+                     return;
+diff -ruN orig/vn/lapro/u3.java new/vn/lapro/u3.java
+--- orig/reconstructed-project/src/main/java/vn/lapro/u3.java	2026-12-02 08:53:36.219708788 +0700
++++ new/reconstructed-project/src/main/java/vn/lapro/u3.java	2026-12-02 08:54:26.976541897 +0700
+@@ -1,10 +1,7 @@
+ package vn.lapro;
+ 
+-import javax.microedition.lcdui.Image;
+-
+ public class u3 implements hm {
+     private _o P;
+-    private static long b_long;
+ 
+     u3(_o var1) {
+         this.P = var1;
+@@ -21,67 +18,7 @@
+     public u3() {
+     }
+ 
+-    public static boolean m(Image var0, hm var1) {
+-        if (GameMidlet.a_int == 3 && !GameMidlet.a_m6.kz_boolean) {
+-            cf var3;
+-            cf var13;
+-            int var4 = (var3 = var13 = new cf(var0)).f_Image.getWidth();
+-            int var5 = var3.f_Image.getHeight();
+-            int[] var6 = new int[var4 * var5];
+-            var3.f_Image.getRGB(var6, 0, var4, 0, 0, var4, var5);
+-            int[][] var7 = new int[var5][var4];
+-
+-            for (int var8 = 0; var8 < var5; var8++) {
+-                for (int var9 = 0; var9 < var4; var9++) {
+-                    int var10;
+-                    var10 = (var10 = var6[var8 * var4 + var9]) != -1 && var10 != 0 ? 0 : 1;
+-                    var7[var8][var9] = var10;
+-                }
+-            }
+-
+-            StringBuffer var17 = new StringBuffer(var5 * var4);
+-
+-            for (int var18 = 0; var18 < var5; var18++) {
+-                for (int var20 = 0; var20 < var4; var20++) {
+-                    var17.append(var7[var18][var20]);
+-                }
+-            }
+-
+-            var3.l_String = var17.toString();
+-            String var14 = var13.l_String;
+-            t6 var15 = new t6();
+-
+-            try {
+-                Runtime var16 = Runtime.getRuntime();
+-                var15.g("captchaText", var14);
+-                var15.g("userName", _t.o().HD.L().trim());
+-                var15.t("memory", var16.totalMemory() / b_long);
+-                var15.g("providerAndClientType", _z.Q + ":" + _w.c_String + ":" + d9.t_String);
+-                var15.g("platform", System.getProperty("microedition.platform") == null ? "null" : System.getProperty("microedition.platform"));
+-            } catch (kd var12) {
+-                var12.printStackTrace();
+-            }
+-
+-            try {
+-                new Thread(new ka(new dh("<KEY-REDACTED>").G(var15.toString()), "http://upxu.net", "deCaptcha", new vh(var1))).start();
+-                return true;
+-            } catch (Exception var11) {
+-                var11.printStackTrace();
+-                return false;
+-            }
+-        } else {
+-            return false;
+-        }
+-    }
+-
+     private static kd a(kd var0) {
+         return var0;
+     }
+-
+-    static {
+-        long var0 = 2326726933580378027L;
+-        long var10002 = 2326726933580377003L ^ var0;
+-        byte var10001 = -1;
+-        b_long = var10002;
+-    }
+ }
+diff -ruN orig/vn/lapro/vh.java new/vn/lapro/vh.java
+--- orig/reconstructed-project/src/main/java/vn/lapro/vh.java	2026-12-02 08:53:36.219708788 +0700
++++ new/reconstructed-project/src/main/java/vn/lapro/vh.java	1970-01-01 08:00:00.000000000 +0800
+@@ -1,35 +0,0 @@
+-package vn.lapro;
+-
+-public final class vh implements q4 {
+-    private final hm O;
+-
+-    public vh(hm var1) {
+-        this.O = var1;
+-    }
+-
+-    public final void T(String var1) {
+-        try {
+-            t6 var3;
+-            if ((var3 = new t6(new dh("<KEY-REDACTED>").H(var1))).O("status") != 1) {
+-                GameMidlet.a_m6.kz_boolean = true;
+-                Thread.sleep(3000L);
+-                vo.I(var3.Q("message"));
+-                return;
+-            }
+-
+-            vo.J.v_q5.M(var3.Q("captcha"));
+-            Thread.sleep(3000L);
+-            this.O.l();
+-        } catch (Exception var2) {
+-            var2.printStackTrace();
+-        }
+-    }
+-
+-    public final void J() {
+-        vo.I("Không thể lấy dữ liệu captcha");
+-    }
+-
+-    private static Exception a(Exception var0) {
+-        return var0;
+-    }
+-}

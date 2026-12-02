@@ -1,0 +1,10 @@
+0	farm
+1	delay
+2	Đã lưu cài đặt
+3	idleDim
+4	dragon
+5	love
+6	egg
+7	Bạn nên bật auto farm để đảm bảo có thể sử dụng được các chức năng khác!
+8	mode
+9	report

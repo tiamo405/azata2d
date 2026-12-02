@@ -1,0 +1,212 @@
+class	kind	field	strings	applied	inlined	emulatorStop	note	replayedEffects
+_0	ARRAY_FIELD	a	3	true	3	new java/lang/StringBuffer		0
+_1	SINGLE_FIELD	c	1	true	1	anewarray java/lang/Integer		0
+_3	ARRAY_FIELD	db	2	true	2	anewarray java/lang/Integer		0
+_5	ARRAY_FIELD	db	8	true	8	anewarray java/lang/Integer		0
+_6	ARRAY_FIELD	f	63	true	69	anewarray java/lang/Integer		0
+_7	ARRAY_FIELD	a	5	true	5	return		0
+_8	SINGLE_FIELD	a	1	true	1	return		0
+_9	ARRAY_FIELD	ab	2	true	2	return		2
+_c	ARRAY_FIELD	a	2	true	5	anewarray java/lang/Integer		0
+_d	ARRAY_FIELD	db	9	true	9	anewarray java/lang/Integer		0
+_e	SINGLE_FIELD	db	1	true	1	anewarray java/lang/Integer		0
+_f	ARRAY_FIELD	a	8	true	9	anewarray java/lang/Integer		0
+_g	ARRAY_FIELD	a	7	true	7	anewarray java/lang/Integer		0
+_h	ARRAY_FIELD	a	9	true	9	anewarray java/lang/Integer		0
+_i	SINGLE_FIELD	c	1	true	1	anewarray java/lang/Integer		0
+_j	SINGLE_FIELD	bb	1	true	1	anewarray java/lang/Integer		0
+_k	ARRAY_FIELD	a	6	true	6	anewarray java/lang/Long		0
+_l	ARRAY_FIELD	c	6	true	6	anewarray java/lang/Integer		0
+_n	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Integer		0
+_o	ARRAY_FIELD	c	6	true	6	anewarray java/lang/Integer		0
+_p	ARRAY_FIELD	cb	24	true	25	anewarray java/lang/Integer		0
+_q	ARRAY_FIELD	a	10	true	10	anewarray java/lang/Integer		0
+_r	ARRAY_FIELD	f	3	true	3	anewarray java/lang/Long		0
+_s	ARRAY_FIELD	cb	46	true	50	anewarray java/lang/Integer		0
+_t	ARRAY_FIELD	u	49	true	55	anewarray java/lang/Integer		0
+_u	ARRAY_FIELD	cb	6	true	6	anewarray java/lang/Integer		0
+_v	ARRAY_FIELD	a	2	true	3	anewarray java/lang/Integer		0
+_w	ARRAY_FIELD	a	12	true	12	anewarray java/lang/Integer		0
+_x	SINGLE_LOCAL	-	1	true	1	anewarray java/lang/Integer		0
+_y	ARRAY_FIELD	b	9	true	11	return		0
+_z	ARRAY_FIELD	cb	3	true	3	anewarray java/lang/Integer		0
+c1	SINGLE_FIELD	a	1	true	1	return		0
+c8	SINGLE_FIELD	a	1	true	1	return		0
+cb	SINGLE_FIELD	a	1	true	1	return		0
+cc	ARRAY_FIELD	a	6	true	6	return		0
+cd	SINGLE_FIELD	a	1	true	1	return		0
+ce	ARRAY_FIELD	a	2	true	2	return		0
+cg	ARRAY_FIELD	a	2	true	2	return		0
+cl	ARRAY_FIELD	a	7	true	7	return		0
+cm	ARRAY_FIELD	a	3	true	3	return		0
+cn	ARRAY_FIELD	a	16	true	16	anewarray java/lang/Integer		0
+cp	ARRAY_FIELD	a	2	true	2	anewarray java/lang/Long		0
+cs	SINGLE_FIELD	d	1	true	1	return		0
+ct	ARRAY_FIELD	a	5	true	5	anewarray java/lang/Integer		0
+cx	ARRAY_FIELD	ab	452	true	455	return		0
+cz	ARRAY_FIELD	a	2	true	2	return		0
+d5	ARRAY_FIELD	c	36	true	44	return		0
+d7	SINGLE_FIELD	d	1	true	1	return		0
+d9	ARRAY_FIELD	cb	68	true	69	anewarray java/lang/Integer		0
+da	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Integer		0
+dc	ARRAY_FIELD	a	2	true	2	return		0
+dd	SINGLE_FIELD	a	1	true	1	return		0
+de	SINGLE_FIELD	a	1	true	1	return		0
+dh	ARRAY_FIELD	a	2	true	2	return		0
+dn	ARRAY_FIELD	a	3	true	3	return		0
+dp	SINGLE_FIELD	a	1	true	1	return		0
+dx	ARRAY_FIELD	a	6	true	6	anewarray java/lang/Integer		0
+dz	SINGLE_FIELD	a	1	true	1	return		0
+e1	ARRAY_FIELD	e	27	true	42	return		0
+e2	ARRAY_FIELD	b	3	true	3	return		0
+e3	ARRAY_FIELD	a	11	true	11	anewarray java/lang/Long		0
+e5	ARRAY_FIELD	a	5	true	5	anewarray java/lang/Integer		0
+e7	ARRAY_FIELD	b	16	true	23	return		0
+e8	ARRAY_FIELD	a	4	true	4	return		0
+ed	ARRAY_FIELD	a	20	true	29	return		0
+eg	ARRAY_FIELD	a	37	true	37	new java/util/Hashtable		0
+eh	ARRAY_FIELD	a	3	true	3	return		0
+el	SINGLE_FIELD	a	1	true	1	return		0
+ep	ARRAY_FIELD	b	4	true	4	return		0
+er	ARRAY_FIELD	a	4	true	4	return		0
+eu	ARRAY_LOCAL	-	3	true	3	new eu		0
+ev	SINGLE_FIELD	b	1	true	1	return		0
+ew	SINGLE_FIELD	c	1	true	1	return		0
+f	ARRAY_FIELD	d	3	true	3	invokevirtual java/lang/Object.getClass		0
+g	ARRAY_FIELD	a	6	true	6	return		0
+h4	ARRAY_FIELD	h	30	true	34	anewarray java/lang/Integer		0
+ha	SINGLE_FIELD	a	1	true	1	return		0
+hx	ARRAY_FIELD	a	4	true	4	anewarray java/lang/Integer		0
+i	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Integer		0
+j	ARRAY_FIELD	a	2	true	2	return		0
+k2	ARRAY_FIELD	a	6	true	6	return		0
+k9	ARRAY_FIELD	a	22	true	27	anewarray java/lang/Integer		0
+k_	ARRAY_FIELD	a	3	true	3	return		0
+ka	ARRAY_FIELD	a	10	true	11	return		0
+kb	ARRAY_FIELD	a	4	true	4	anewarray java/lang/Integer		0
+kc	ARRAY_FIELD	a	30	true	30	return		0
+kh	ARRAY_FIELD	a	7	true	8	anewarray cw		0
+kj	ARRAY_FIELD	a	3	true	3	new kj		0
+kk	ARRAY_FIELD	b	4	true	4	return		0
+kn	ARRAY_FIELD	a	8	true	8	new java/lang/StringBuffer		0
+ko	ARRAY_FIELD	a	4	true	4	return		0
+kp	SINGLE_FIELD	c	1	true	1	getstatic vo.GO:Lmr;		0
+kq	ARRAY_FIELD	b	40	true	40	anewarray java/lang/Integer		0
+ks	ARRAY_FIELD	a	26	true	26	anewarray java/lang/Integer		0
+ku	ARRAY_FIELD	a	2	true	2	new java/lang/StringBuffer		0
+kv	ARRAY_FIELD	b	10	true	10	return		0
+kx	ARRAY_FIELD	a	5	true	5	return		0
+ky	ARRAY_FIELD	a	4	true	4	anewarray java/lang/Integer		0
+l4	SINGLE_FIELD	a	1	true	1	return		0
+l_	ARRAY_FIELD	a	13	true	13	new java/util/Vector		0
+lb	ARRAY_FIELD	a	10	true	10	return		0
+ld	SINGLE_FIELD	a	1	true	1	return		0
+lf	ARRAY_FIELD	a	3	true	4	return		0
+lj	ARRAY_FIELD	a	2	true	2	return		0
+lo	ARRAY_FIELD	a	2	true	2	return		0
+lp	ARRAY_FIELD	b	3	true	3	return		0
+m1	ARRAY_FIELD	a	2	true	2	return		0
+m6	ARRAY_FIELD	ab	7	true	7	anewarray java/lang/Integer		0
+m9	ARRAY_FIELD	ab	16	true	16	anewarray java/lang/Integer		0
+md	SINGLE_FIELD	c	1	true	1	return		0
+me	ARRAY_FIELD	a	22	true	22	return		0
+mj	SINGLE_FIELD	b	1	true	1	return		0
+mm	SINGLE_FIELD	a	1	true	1	return		0
+mo	ARRAY_FIELD	c	2	true	2	anewarray java/lang/Integer		0
+mp	ARRAY_LOCAL	-	43	true	43	return		0
+mq	ARRAY_FIELD	y	2	true	2	anewarray java/lang/Integer		0
+mu	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Integer		0
+mv	ARRAY_FIELD	a	2	true	2	return		0
+mz	SINGLE_FIELD	a	1	true	1	return		0
+n	ARRAY_FIELD	a	5	true	5	return		0
+o	ARRAY_FIELD	a	26	true	36	return		0
+p	ARRAY_FIELD	a	3	true	3	return		0
+q5	ARRAY_FIELD	e	42	true	44	anewarray java/lang/Integer		0
+q7	ARRAY_FIELD	a	7	true	7	return		0
+q_	ARRAY_FIELD	f	28	true	28	return		0
+qa	SINGLE_FIELD	a	1	true	1	return		0
+qb	ARRAY_FIELD	a	6	true	6	return		0
+qe	ARRAY_LOCAL	-	4	true	4	anewarray java/lang/Integer		0
+qg	ARRAY_FIELD	a	4	true	4	return		0
+qh	ARRAY_FIELD	a	4	true	4	return		0
+qk	ARRAY_FIELD	a	6	true	6	return		0
+ql	ARRAY_FIELD	a	2	true	2	return		0
+qm	ARRAY_FIELD	a	3	true	3	return		0
+qo	ARRAY_FIELD	a	4	true	4	return		0
+qp	ARRAY_FIELD	c	35	true	35	return		0
+qt	ARRAY_FIELD	a	10	true	10	return		0
+qu	ARRAY_FIELD	t	93	true	93	return		0
+qw	ARRAY_FIELD	a	3	true	3	return		0
+qz	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Long		0
+r	ARRAY_FIELD	a	6	true	6	anewarray java/lang/Integer		0
+s1	SINGLE_FIELD	b	1	true	1	return		0
+s3	ARRAY_FIELD	a	2	true	2	return		0
+s6	ARRAY_FIELD	a	3	true	3	return		0
+s9	ARRAY_FIELD	b	42	true	47	anewarray java/lang/Integer		0
+s_	ARRAY_FIELD	b	4	true	4	new s_		0
+sa	ARRAY_FIELD	b	16	true	18	anewarray java/lang/Long		0
+sb	SINGLE_FIELD	a	1	true	1	return		0
+se	ARRAY_FIELD	a	2	true	2	return		0
+sh	SINGLE_FIELD	a	1	true	1	return		0
+si	ARRAY_FIELD	a	10	true	10	return		0
+sj	SINGLE_FIELD	b	1	true	1	return		0
+sk	ARRAY_FIELD	a	2	true	2	return		0
+sm	SINGLE_FIELD	b	1	true	1	new sm		0
+sr	ARRAY_FIELD	b	8	true	8	return		0
+ss	ARRAY_FIELD	a	2	true	2	return		0
+sv	SINGLE_FIELD	a	1	true	1	return		0
+sw	ARRAY_FIELD	a	2	true	2	return		0
+sx	SINGLE_FIELD	b	1	true	1	return		0
+t1	ARRAY_FIELD	a	25	true	29	anewarray java/lang/Long		0
+t3	ARRAY_FIELD	a	8	true	8	return		0
+t6	ARRAY_FIELD	a	35	true	43	getstatic java/lang/Boolean.TRUE:Ljava/lang/Boolean;		0
+t8	ARRAY_FIELD	a	17	true	17	anewarray java/lang/Integer		0
+tb	ARRAY_FIELD	c	24	true	24	return		0
+tc	ARRAY_FIELD	a	4	true	4	return		0
+te	SINGLE_FIELD	a	1	true	1	return		0
+th	ARRAY_FIELD	a	2	true	2	return		0
+ti	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Long		0
+tn	ARRAY_FIELD	a	4	true	4	anewarray java/lang/Integer		0
+to	ARRAY_FIELD	a	27	true	27	new qk		0
+tq	ARRAY_FIELD	a	3	true	3	return		0
+tr	ARRAY_FIELD	a	22	true	22	anewarray java/lang/Long		0
+tv	ARRAY_FIELD	a	3	true	3	return		0
+tz	ARRAY_FIELD	a	7	true	7	return		0
+u2	SINGLE_FIELD	a	1	true	1	return		0
+u3	ARRAY_FIELD	a	11	true	11	return		0
+u5	SINGLE_FIELD	a	1	true	1	return		0
+u8	ARRAY_FIELD	a	3	true	4	return		0
+ub	SINGLE_FIELD	a	1	true	1	return		0
+uf	ARRAY_FIELD	a	3	true	3	return		0
+um	SINGLE_FIELD	a	1	true	1	return		0
+un	SINGLE_FIELD	a	1	true	1	return		0
+uq	SINGLE_FIELD	a	1	true	1	return		0
+uu	ARRAY_FIELD	a	8	true	8	new java/util/Vector		0
+uw	ARRAY_FIELD	a	3	true	3	return		0
+uy	SINGLE_FIELD	a	1	true	1	return		0
+v	ARRAY_FIELD	a	15	true	15	return		0
+v6	ARRAY_FIELD	a	2	true	2	return		0
+v_	ARRAY_FIELD	a	19	true	19	return		0
+vd	SINGLE_FIELD	a	1	true	1	return		0
+vh	ARRAY_FIELD	a	5	true	5	anewarray java/lang/Long		0
+vl	ARRAY_FIELD	a	13	true	14	return		0
+vn/lapro/GameMidlet	ARRAY_FIELD	d	19	true	19	anewarray [[Ljava/lang/String;		2
+vo	ARRAY_FIELD	ab	21	true	23	anewarray java/lang/Integer		0
+vq	ARRAY_FIELD	b	16	true	16	return		0
+vt	SINGLE_FIELD	a	1	true	1	return		0
+vu	ARRAY_FIELD	a	12	true	12	return		0
+vv	ARRAY_FIELD	a	15	true	15	return		0
+w	SINGLE_FIELD	a	1	true	1	return		0
+w1	ARRAY_FIELD	a	2	true	2	anewarray java/lang/Integer		0
+w3	ARRAY_FIELD	a	9	true	9	return		0
+w5	SINGLE_FIELD	a	1	true	1	return		0
+wd	ARRAY_FIELD	b	2	true	2	return		0
+we	ARRAY_FIELD	a	3	true	3	return		0
+wf	SINGLE_FIELD	a	1	true	1	return		0
+wm	SINGLE_FIELD	a	1	true	1	anewarray java/lang/Integer		0
+wn	ARRAY_FIELD	a	10	true	10	return		0
+wp	ARRAY_FIELD	a	7	true	7	return		0
+wq	ARRAY_FIELD	a	2	true	2	return		0
+ww	ARRAY_FIELD	a	15	true	15	anewarray java/lang/Long		0
+wx	ARRAY_FIELD	b	27	true	27	anewarray java/lang/Integer		0
+z	ARRAY_FIELD	a	5	true	5	return		0

@@ -1,0 +1,10 @@
+0	/race/bui/d0
+1	.png
+2	/race/popup/time.png
+3	.png
+4	/race/29.png
+5	/race/bui/w
+6	/race/popup/bt0.png
+7	/race/popup/bt1.png
+8	/race/popup/tile1.png
+9	/race/28.png

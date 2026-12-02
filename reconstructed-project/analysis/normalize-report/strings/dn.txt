@@ -1,0 +1,3 @@
+0	Bạn phải nhập 1 số lớn hơn 0
+1	Đến ô:
+2	Bạn phải nhập vào một số

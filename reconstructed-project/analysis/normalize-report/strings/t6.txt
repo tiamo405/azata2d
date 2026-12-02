@@ -1,0 +1,35 @@
+0	Expected a ',' or '}'
+1	\\n
+2	\\f
+3	] is not a JSONArray.
+4	JSONObject[
+5	[]
+6	\\r
+7	Expected a ':' after a key
+8	] is not a JSONObject.
+9	Null key.
+10	null
+11	JSON does not allow non-finite numbers.
+12	\\b
+13	A JSONObject text must begin with '{'
+14	""
+15	false
+16	] is not a Boolean.
+17	: 
+18	] is not a number.
+19	\\t
+20	Null pointer
+21	: 
+22	null
+23	{}
+24	JSONObject[
+25	000
+26	A JSONObject text must end with '}'
+27	,\n
+28	] not found.
+29	Bad value from toJSONString: 
+30	] is not a number.
+31	\\u
+32	true
+33	,\n
+34	JSON does not allow non-finite numbers

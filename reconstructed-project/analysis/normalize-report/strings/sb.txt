@@ -1,0 +1,1 @@
+0	Quảng nghỉ có thể chỉnh lâu hơn tuỳ máy của bạn và server teamobi, nhanh quá có thể bị mất kết nối, nên set ở mức 1000

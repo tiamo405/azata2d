@@ -1,0 +1,27 @@
+0	get
+1	eventMatchingNoti
+2	headNoti
+3	rotateCode
+4	updateNoti
+5	isDraw
+6	Mod-Version
+7	rotateName
+8	Không thể lấy dữ liệu, auto không thể dùng được!
+9	getDefaultData
+10	mainNoti
+11	delayWheel
+12	isEventSupport
+13	isAutoLogin
+14	roamingTime
+15	listNPC
+16	listMap
+17	http://upxu.net
+18	fishMatchingNoti
+19	eventChat
+20	k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb
+21	farmCodeData
+22	Không thể lấy dữ liệu!
+23	maxArea
+24	listMenu
+25	listBlockUsers
+26	version

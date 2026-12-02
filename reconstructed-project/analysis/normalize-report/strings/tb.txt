@@ -1,0 +1,24 @@
+0	Xóa tài khoản
+1	Quay lại
+2	Bạn chưa nhập tài khoản hoặc mật khẩu.
+3	! 
+4	Thôi
+5	Tài khoản đã tồn tại.
+6	Tài khoản (
+7	Đang sửa: 
+8	Thêm tài khoản
+9	» 
+10	Sửa
+11	Xóa
+12	Đăng nhập
+13	Lưu
+14	Thêm tài khoản
+15	Tài khoản được lưu trên máy
+16	 khỏi máy?
+17	Xóa luôn
+18	Thêm
+19	Sửa tài khoản
+20	Đóng
+21	Xóa tài khoản 
+22	Nhập thông tin tài khoản mới
+23	Chưa có tài khoản nào được lưu.

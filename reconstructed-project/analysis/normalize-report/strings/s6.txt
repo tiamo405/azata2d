@@ -1,0 +1,3 @@
+0	_getPeriodCaptcha
+1	getPeriodCaptcha
+2	Có lỗi xảy ra!

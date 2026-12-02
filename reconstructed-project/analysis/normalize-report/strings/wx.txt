@@ -1,0 +1,27 @@
+0	auto đánh boss
+1	npc
+2	npc
+3	Thông số
+4	rotate
+5	Auto đánh boss
+6	boss
+7	NPC Shortcut
+8	rotate
+9	auto use rotate code
+10	Tự kết nối lại
+11	ms
+12	autoLogin
+13	Vào khu trống
+14	Auto
+15	autoLogin
+16	boss
+17	Báo danh sự kiện
+18	Bạn đã khởi động chức năng 
+19	Bạn nên tắt auto tìm npc trước khi thực hiện các thao tác khác nhé
+20	Tìm NPC nào?
+21	. Auto này sẽ chặn hết tất cả thông báo cho đến khi bạn tắt auto tìm npc!. Bạn nên tắt auto tìm npc trước khi thực hiện các thao tác khác nhé
+22	Cài đặt event
+23	roam
+24	Delay chuyển khu
+25	roam
+26	Auto tìm npc

@@ -1,0 +1,30 @@
+services:
+  ocr:
+    build:
+      context: .
+      target: runtime
+    image: captcha-ocr-service:latest
+    env_file:
+      - path: .env
+        required: false
+    ports:
+      - "${OCR_HOST_PORT:-8800}:8800"
+    volumes:
+      - ./models:/app/models:ro   # custom *.traineddata; enable with OCR_TESSDATA_DIR=/app/models
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp                      # pytesseract's short-lived temp files stay in RAM
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys; sys.exit(urllib.request.urlopen('http://127.0.0.1:8800/health', timeout=4).status != 200)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 10s
+      retries: 3
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"

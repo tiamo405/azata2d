@@ -1,0 +1,10 @@
+0	msgType
+1	Connection
+2	Content-length
+3	UTF-8
+4	application/json; charset=utf-8
+5	Content-Type
+6	HTTP Error: 
+7	UTF-8
+8	POST
+9	keep-alive

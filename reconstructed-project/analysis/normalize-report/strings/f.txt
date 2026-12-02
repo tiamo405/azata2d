@@ -1,0 +1,3 @@
+0	Witch answer: 
+1	Witch question: 
+2	UTF-8

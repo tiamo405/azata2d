@@ -1,0 +1,19 @@
+0	http://teamobi.com/srvips/avatarinterd2.txt
+1	http://trochoididong.us/srvips/avatarinter_C.txt
+2	//textMiniMap plain
+3	Content-Type
+4	Connection
+5	avatar
+6	Xu So Dieu Ky
+7	LAPRO
+8	Thanh Pho Dieu Ky
+9	http://trochoididong.us/srvips/avatar_C.txt
+10	GET
+11	close
+12	Thanh Pho Hoan My
+13	http://teamobi.com/srvips/avatar2.txt
+14	/agent.txt
+15	112.213.85.101
+16	UTF-8
+17	/provider.txt
+18	112.213.85.102

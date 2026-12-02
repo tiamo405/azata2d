@@ -1,0 +1,16 @@
+0	joinId = 
+1	doCommunicate: 
+2	cityMapId = 
+3	microedition.platform
+4	setProviderAndClientType: 
+5	doUpgradeInventory: 
+6	doRegisterByEmail: 
+7	2.5.8
+8	   
+9	doRequestCmdRotate: 
+10	requestShop: 
+11	textrms
+12	    
+13	    
+14	null
+15	textrms

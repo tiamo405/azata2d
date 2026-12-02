@@ -1,0 +1,4 @@
+0	Quick Npc
+1	Ghép ảnh rương đồ
+2	Đi bán đá
+3	Đi chăm farm

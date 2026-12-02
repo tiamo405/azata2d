@@ -1,0 +1,3 @@
+0	Hai mật khẩu không giống nhau
+1	Bạn chưa nhập tên
+2	Bạn chưa nhập mật khẩu

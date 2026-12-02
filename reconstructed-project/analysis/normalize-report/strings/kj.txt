@@ -1,0 +1,3 @@
+0	audio/midi
+1	VolumeControl
+2	VolumeControl

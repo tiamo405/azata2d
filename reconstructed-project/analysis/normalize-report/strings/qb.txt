@@ -1,0 +1,6 @@
+0	doGetHandler: 
+1	    
+2	Nhiệm vụ cá nhân
+3	Quyền Riêng Tư
+4	onUpgradeInventory: 
+5	Tiện ích

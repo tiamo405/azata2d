@@ -1,0 +1,5 @@
+0	input buffer too short
+1	cannot change encrypting state without providing key.
+2	initialisation vector must be the same length as block size
+3	cannot change encrypting state without providing key.
+4	input buffer too short

@@ -1,0 +1,6 @@
+0	up
+1	/main.av
+2	/on/select.on
+3	/on/logo.on
+4	Top
+5	/on/iconGame0.on

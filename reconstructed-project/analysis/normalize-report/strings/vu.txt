@@ -1,0 +1,12 @@
+0	http://upxu.net
+1	time
+2	null
+3	userName
+4	platform
+5	Nhập số lần
+6	memory
+7	Bạn muốn sử dụng vật phẩm này?\n Có thể lựa chọn dùng 1 lần hoặc nhiều lần.
+8	providerAndClientType
+9	microedition.platform
+10	time
+11	Dùng 1 lần

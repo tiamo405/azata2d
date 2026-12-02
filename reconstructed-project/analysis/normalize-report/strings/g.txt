@@ -1,0 +1,6 @@
+0	_getFishing
+1	color2
+2	Có lỗi xảy ra!
+3	status
+4	message
+5	Kết nối thất bại hãy kiểm tra lại internet

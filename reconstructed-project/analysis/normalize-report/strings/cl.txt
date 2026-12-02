@@ -1,0 +1,7 @@
+0	Mật khẩu:
+1	mật khẩu:
+2	Nhập lại
+3	Số di động
+4	Tên:
+5	Đăng Ký
+6	hoặc email:

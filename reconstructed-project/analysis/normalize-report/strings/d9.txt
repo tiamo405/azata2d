@@ -1,0 +1,68 @@
+0	 hiện thông tin
+1	Trang sức
+2	Dừng auto treo
+3	100
+4	Đá
+5	tặng quà
+6	Yes
+7	NPC Thủy Tổ
+8	8000 xu
+9	Chuyển khu
+10	Đá
+11	 (
+12	Đã set tốc độ quay số = 
+13	  
+14	Auto Tài Xỉu
+15	Thợ Rèn
+16	     
+17	Xoá hết danh sách
+18	iamdev
+19	Chuyển tài khoản
+20	: 
+21	..
+22	onWeddingStart 2222222222222222222: 
+23	tho.kim.hoan
+24	/citiMap
+25	[]
+26	Đăng xuất
+27	. 
+28	Tặng
+29	/main.av
+30	Chặn vĩnh viễn 
+31	Time: 
+32	doJoinShop: 
+33	Nón
+34	Bạn có muốn biến hình tiếp nữa không?
+35	dmw
+36	Tặng
+37	Danh sách NPC
+38	updateWedding1111111111111: 
+39	Đã gỡ hết tất cả người bị chặn
+40	Để sử dụng auto câu cá các bạn hãy ra chỗ chọn map, mở menu rồi cài đặt auto (Treo game)
+41	Thêm NPC 
+42	Auto anh - việt: 
+43	muốn biến hình kirby
+44	: 
+45	Cầm tay
+46	Đã có NPC này trong danh sách.
+47	onGiftGiving: 
+48	Chuyển map
+49	Áo
+50	).
+51	Quần
+52	xyzcaophim
+53	, 
+54	) 
+55	delaywheel
+56	Menu
+57	Khác
+58	Tự động cứu nữ hoàng
+59	unblock
+60	typeJoin: 
+61	ptw
+62	ct
+63	Nâng cao
+64	Bỏ ra
+65	tho.kim.hoan
+66	GM Tools
+67	Turn on dev mode

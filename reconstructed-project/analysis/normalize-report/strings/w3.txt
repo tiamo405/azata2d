@@ -1,0 +1,9 @@
+0	streakMin
+1	maxRounds
+2	takeProfit
+3	betAmount
+4	martMultPct
+5	enabled
+6	stopLoss
+7	moneyMode
+8	sideMode

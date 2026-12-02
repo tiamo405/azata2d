@@ -1,0 +1,24 @@
+0	trứng kiến
+1	ca
+2	 pair=
+3	[fish] solver FAIL frame=
+4	cucphao
+5	[fish] solver OK ans=
+6	 shape=
+7	cá chép vàng
+8	mồi cơm
+9	cần sử dụng cần câu để câu cá
+10	Bạn không thể dùng chức năng câu cá. Vui lòng thoát game rồi vào khu sinh thái trước.
+11	cần vé câu
+12	/effect.av
+13	Tự bán cá: 
+14	Lọc cá: 
+15	Để dùng chức năng này, bạn vui lòng tắt tự bán cá!
+16	nokia
+17	mồi trùng
+18	Mồi: 
+19	để câu cá khu vực này
+20	không
+21	nokia
+22	[fish] server MISS (hut) idFish=
+23	Không trúng cá!

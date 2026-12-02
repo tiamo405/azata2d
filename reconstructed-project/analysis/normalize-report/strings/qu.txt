@@ -1,0 +1,93 @@
+0	đã đầy, bạn không thể mua thêm
+1	Khu mua mồi
+2	Báo danh hằng ngày: 
+3	Bỏ hết NHB
+4	Khu mua sắm
+5	Khu cá mập
+6	Auto chat
+7	Số cá câu được: 
+8	Bạn cần thẻ quay số miễn phí
+9	Chặn mời oẳn tù xì: 
+10	Danh sách lệnh chat
+11	Thời gian về farm
+12	Cài đặt auto
+13	Fishing Rod
+14	Vì lý do nào đó mà không thể chuyển khu được\nCó thể do game lag hoặc khu đầy!
+15	pharaoh
+16	Bến xe công viên
+17	Bán hết
+18	nu.hoang
+19	Khu mặt trời
+20	Bỏ hết bột magic
+21	Để dùng auto hôn, bạn cần chỉ vào người đó trước
+22	chức năng nhận đồ ngày
+23	Vật nuôi
+24	Khu giải trí
+25	ô trống trong rương để tiến hành câu cá
+26	Khu bên phải mặt trời
+27	Bán vật nuôi
+28	Chăm sóc smart
+29	Nhà bếp
+30	Bật
+31	Khu sinh thái
+32	Unikey: 
+33	Cây trồng
+34	nhận được một ngọc huyền bí
+35	cần sử dụng mồi câu để câu cá
+36	Event Support
+37	Bán rùa
+38	Thường
+39	Telex
+40	Khu thú nuôi
+41	Cài đặt
+42	lai.buon
+43	Khu clan
+44	Khu ăn xin trái
+45	Rương đồ
+46	Bỏ hết KCX
+47	Khu cá rô
+48	Đóng băng mũi tên: 
+49	Bán trâu
+50	Công viên
+51	Bán heo
+52	VNI
+53	Số kim cương: 
+54	Thu tim nhà đôi: 
+55	Auto hôn
+56	Tự bỏ KCX: 
+57	Chặn thông báo trắng: 
+58	Giữ cần câu VIP/Sắt: 
+59	Cửa hàng
+60	Thu nông phẩm
+61	Bán đá
+62	tho.kim.hoan
+63	3 ô trống trong rương
+64	Tắt
+65	Bỏ hết mồi
+66	Khu ngoại ô
+67	Tự bỏ kim cương: 
+68	nhận được một kim cương xanh
+69	Khu cô giáo
+70	Bán bò
+71	mời bạn chơi oẳn tù xì
+72	Khu saitama
+73	Bán cá
+74	Bán vịt
+75	Khu tiệc cưới
+76	của bạn đã đầy
+77	Bán gà
+78	Tự bỏ NHB: 
+79	Bật
+80	Khu ăn xin phải
+81	Tự động xoá đồ ngày: 
+82	Smart auto
+83	Tắt
+84	Đã tắt auto hôn
+85	Lệnh chuyển khu:\nk + số khu VD: k1,k2,k3\n\n\nLệnh chuyển map:\nm + số map VD: m1,m2,m3\n\n\nRotate Command: \nr + mã rotate VD: r25
+86	Thời gian về farm (phút)
+87	Đã bật auto hôn
+88	Khu cá lóc
+89	Bán cừu
+90	Khu hồ nước
+91	Auto chơi: 
+92	Bạn không đủ tiền

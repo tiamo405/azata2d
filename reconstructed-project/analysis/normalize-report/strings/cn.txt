@@ -1,0 +1,16 @@
+0	fish_config
+1	isSellDiamond
+2	baitId
+3	timeSellDiamond
+4	isAutoBuyTicket
+5	isKeepYellowFish
+6	fishingZone
+7	fishingZone
+8	fishingRodId
+9	isKeepYellowFish
+10	isAutoBuyTicket
+11	baitId
+12	isSellDiamond
+13	timeSellDiamond
+14	fishingRodId
+15	fish_config

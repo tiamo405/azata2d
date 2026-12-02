@@ -1,0 +1,11 @@
+0	memory
+1	k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb
+2	http://upxu.net
+3	deCaptcha
+4	null
+5	providerAndClientType
+6	captchaText
+7	microedition.platform
+8	microedition.platform
+9	userName
+10	platform

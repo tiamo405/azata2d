@@ -1,0 +1,452 @@
+0	Đồng ý
+1	Tiếp
+2	Đôi
+3	Sẵn sàng
+4	Nghe lớn
+5	Gui cho ban be
+6	Đã có vật phẩm
+7	Vượt qua bao khó khăn thử thách bằng tình yêu vĩnh cửu, sau cùng cả hai đã đạt đến bến bờ hạnh phúc.
+8	Thoát
+9	Đã hết 
+10	Bạn hãy chọn vào mục Nông Trại nào
+11	Tin nhắn
+12	Phỏm
+13	Bạn có muốn thoát?
+14	Mật khẩu
+15	Không s.sàng
+16	Thành phố có rất nhiều khu, chúng ta sẽ đến từng khu để tìm hiểu
+17	Ba lá
+18	Xin chào 
+19	Chặt đôi heo đỏ
+20	Tặng quà
+21	Bạn có muốn nâng cấp giỏ đồ không ?
+22	Thắng
+23	Cờ tướng
+24	Bạn có thấy những ô đất không?
+25	Đang cập nhật dữ liệu..
+26	Chăm sóc vật nuôi
+27	Đây là nhà bán thú nuôi, nơi bạn có thể lựa chọn cho mình những chú pet thật xinh xắn.
+28	 và cô dâu 
+29	Tên tài khoản
+30	Đói bụng
+31	Chúng ta sẽ dạo một vòng qua thành phố này nhé!
+32	Bạn có thể ra khỏi nơi này bằng cách đi đến nơi mũi tên chỉ
+33	Mắt 
+34	Cài đặt
+35	Wifi
+36	Hãy tham quan trường đua trước khi chúng ta di chuyển sang khu vực khác nhé!
+37	Cảm xúc
+38	tặng
+39	/hd
+40	Cháy
+41	Password:
+42	Xong
+43	C.độ yêu cầu: 
+44	Từ chối
+45	Tìm bàn chơi
+46	Xem điều khoản
+47	Khu câu cá rô dành cho người mới tập câu
+48	Hoàn thành
+49	Bạn cần mua gia súc ngoài cửa hàng và thả nó vào đây
+50	Hủy
+51	Nhận
+52	Công viên
+53	Mệt quá
+54	Sự kiện
+55	Cờ tướng
+56	Nấu ăn
+57	Tên
+58	Không
+59	4 người
+60	Nằm
+61	Bạn chưa nhập mật khẩu
+62	Sử dụng vật phẩm này ?
+63	Tóc 
+64	C.Độ: 
+65	Thuốc bổ
+66	Chúng ta sẽ bắt đầu trải nghiệm làm một người nông dân chăm chỉ nhé!
+67	Bỏ món đồ này ?
+68	Lượng khóa
+69	Hết thức ăn.
+70	Chọn T. Phố
+71	Quần 
+72	Bỏ cuộc
+73	Nạp tiền
+74	Thu nhập: 
+75	Hãy vào tham quan thử nhé!
+76	Đây là khu chăn nuôi gia súc.
+77	xu
+78	Bạn có muốn thoát không ?
+79	Chuyển tiền
+80	Xem thành tích
+81	Khu mua sắm
+82	Bạn muốn mua bằng gì?
+83	Khu ngoại ô
+84	Hai mật khẩu mới phải giống nhau.
+85	Đây là khu vực bạn có thể trồng cây.
+86	/normal
+87	Nhớ mật khẩu
+88	Đang vào 
+89	Chặt tứ quý
+90	Thông tin
+91	hiện
+92	Hãy gặp thị trưởng để nhận nhiệm vụ và gặp NPC Hội Nhóm để xin gia nhập vào các hội nhóm.
+93	S.Điệu
+94	Phòng sơ cấp
+95	Bầu Cua
+96	Sữa
+97	Tiến Lên
+98	Không có vật nuôi nào bị bệnh
+99	Bạn có muốn mua không?
+100	Thường
+101	ăn
+102	Sản phẩm
+103	Hãy di chuyển nhân vật đến tham quan tòa thị chính đi nào!
+104	S.Khỏe
+105	Bỏ
+106	Chặt đôi heo 1 đen 1 đỏ
+107	Cấp độ câu cá: 
+108	Chọn
+109	Hiện có: 
+110	Quăng câu
+111	Bản đặt cược
+112	Tiếp theo là khu Mua Sắm, nơi mà bạn có thể lựa chọn cho mình những bộ trang phục đẹp mắt.
+113	Bạn bè
+114	Chuyển tiền
+115	Bầu cua
+116	Khu vực Công Viên là nơi bạn có thể gặp gỡ và trò chuyện với bạn bè
+117	Tưới nước
+118	Sử dụng
+119	Đóng
+120	Xin nhập mật khẩu hiện tại.
+121	Chặt 4 đôi thông
+122	Hãy chọn mục Làm Đất để xới đất nào!
+123	Xem thông tin
+124	Cóc
+125	Bắt buột đánh 3 bích trước.
+126	/medium
+127	Kho của bạn đã hết thức ăn, xin vào cửa hàng đễ mua.
+128	Giao dịch
+129	Đây là cây khế, cây khế sẽ cho thu hoạch trong thời gian nhất định.
+130	Bạn đã bị bắt.
+131	ẩn
+132	Sắp bài xong
+133	Ngồi bệt
+134	Xoay
+135	Mã số thẻ:
+136	Ba đôi thông
+137	Số seri:
+138	Bắt đầu thôi nào! Bạn hãy di chuyển đến đó và chọn một ô đất
+139	Bạn muốn mua vật phẩm này với giá
+140	Nông trại
+141	Đăng ký
+142	Cũ
+143	Cấp độ
+144	Chúc mừng! Bạn đã hoàn thành xong việc làm đất
+145	Mật khẩu
+146	Đóng tab
+147	Mời đến nhà
+148	Nghe nhỏ
+149	Bị cúm
+150	Quay số
+151	Đang mặc
+152	Bạn được mời về nhà bởi 
+153	Đánh
+154	Sử dụng các mũi tên để chọn các bộ quần áo khác nhau
+155	Cắn câu
+156	Kho của bạn đã hết hạt giống, xin vào cửa hàng đễ mua.
+157	Đối thủ thoát. Bạn thắng
+158	Bạn có muốn hủy món đang nấu không?
+159	Số cá câu được: 
+160	Nguyên liệu: 
+161	 Để chọn ngôn ngữ vui lòng khởi động lại game.
+162	Nhảy
+163	Thành phố diệu kỳ còn rất nhiều khu khác để bạn khám phá. Hãy ghé qua khu sân bay thường xuyên để cập nhật các địa điểm mới
+164	Đã
+165	Password:
+166	Chặt heo đỏ
+167	Hãy vào xem một chút nhé!
+168	Xong
+169	Mật khẩu mới phải khác mật khẩu cũ.
+170	Bạn không được đặt ở đây.
+171	Bạn hãy thường xuyên vào tưới nước, bón phân cho cây cho đến khi thu hoạch nhé!
+172	Bạn chưa nhập tên
+173	Bạn chưa nhập mã số thẻ.
+174	Xin nhập lại mật khẩu mới.
+175	Kết nối
+176	Đã đặt mật khẩu.
+177	Mua đồ
+178	Có
+179	Bạn có thể vào thay đổi kiểu tóc và mắt của mình tại Thẩm Mỹ Viện.
+180	Có 3 khu câu cá khác nhau, với 3 cấp độ khác nhau
+181	Ban có muốn quay số món đồ này không ?
+182	Đang nấu
+183	Bạn bị đuổi.
+184	Hãy bước vào khu vực nông trại của bạn để bắt đầu gieo hạt!
+185	Tiếp tục
+186	Chờ đến lượt.
+187	Không đủ 
+188	Bạn bị chủ nhà đuổi.
+189	Đang lấy dữ liệu nông trại...
+190	GPRS
+191	Hôn
+192	Chọn vào tham quan khu Mua Sắm ngay bạn nhé!
+193	Bạn có chắc bỏ lượt?
+194	Bạn chọn quá nhiều bài.
+195	Tiền bán nông sản: 
+196	Chỉnh sửa nhà
+197	Bỏ lượt
+198	xeng
+199	Bạn có thể vào thử Công Viên. Sau khi dạo một vòng hãy đến Trạm Xe Buýt để trở lại nơi này nhé!
+200	Nhắn tin
+201	lát gạch, sơn tường
+202	Tiếng Anh
+203	Nghe vừa
+204	Kho của bạn đã hết phân bón, xin vào cửa hàng đễ mua.
+205	Trị bệnh
+206	Bản thân
+207	Sản lượng
+208	Hoa rơi
+209	 Giờ
+210	Cập nhật
+211	Bản thân
+212	vao
+213	Xin nhập mật khẩu mới.
+214	Kim Cương
+215	Phòng thi đấu
+216	Thấp
+217	Đầu tiên mời bạn vào Shop tham quan. Hãy di chuyển nhân vật đến shop nào.
+218	Bạn có muốn bất đầu lể cưới không ?
+219	Tiến lên
+220	TK nông trại sang chính
+221	OK
+222	Kết bạn
+223	Không có bạn trong khu này.
+224	Bạn đã gieo hạt. Trên mỗi ô đất có hiển thị thời gian bạn có thể thu hoạch được
+225	Không đúng phỏm.
+226	Chuyển, bán đồ
+227	Bị tiêu chảy
+228	Kể từ hôm nay, ta tuyên bố 2 bạn chính thức trở thành vợ chồng.
+229	Mời bạn chọn vào Khu Sinh Thái
+230	Phòng trung cấp
+231	Caro
+232	Đặt
+233	Đây là trường đua thú sôi động. Bạn có thể vào xem những trận đua thú vô cùng hấp dẫn.
+234	Để có thể mua bạn có thể chat chữ cauca cửa hàng sẽ tự động hiện lên
+235	Vĩnh viễn
+236	Bạn chưa nhập lại mật khẩu.
+237	Nam
+238	Tới 
+239	Bạn có muốn không ?
+240	Nhớ
+241	Tim bay
+242	Hòa
+243	Bạn có muốn xem hướng dẫn chơi game không ?
+244	Chào mừng bạn đến với cửa hàng quần áo.
+245	Hãy chọn số lượng muốn mua
+246	Đang kết nối
+247	hiện
+248	Đối thủ chưa sẵn sàng
+249	Đã gửi tin nhắn.
+250	Chặt đôi heo đen
+251	Sảnh
+252	Quay
+253	Đặt mật khẩu
+254	Sức khỏe
+255	Đổi mật khẩu
+256	T.Thiện
+257	Nhập lại
+258	Đang đăng nhập
+259	Đây là tòa thị chính, nơi bạn có thể nhận những nhiệm vụ trong game và xin gia nhập vào các hội nhóm.
+260	Vật Phẩm
+261	Tạo nhân vật
+262	Thành tích
+263	Tỉ lệ
+264	hãy chăm sóc nó, cho ăn và tiêm thuốc bổ đều đặn, đến khi lớn bạn có thể thu hoạch sữa và trứng
+265	Đền ù
+266	Di chuyển
+267	Tiếp theo là khu Sinh Thái, nơi mà bạn có thể thư giãn với việc câu cá
+268	Kho Giống
+269	Tin đến
+270	Cấp độ nông trại: 
+271	co the thu hoach
+272	So dien thoai
+273	Nếu bạn có đủ tiền, hãy chọn mua một bộ quần áo mới
+274	NẠP TIỀN
+275	Hãy chọn mua thử nào!
+276	Làm đất
+277	Chặt 3 đôi thông
+278	Giống
+279	Cao
+280	Xóa bộ nhớ tạm
+281	Trứng
+282	Khu vực nông trại có 4 nơi bạn có thể vào: Cửa hàng, ATM, Nông trại của mình, và Nông trại của bạn bè.
+283	Tiền: 
+284	Nơi đây gồm hội quán cờ, Tòa thị chính, Trường đua pet sôi động và các gian hàng quay số may mắn cùng với đấu giá ngược.
+285	Nếu thoát bạn sẽ bị xử thua. Bạn có muốn thoát?
+286	Ban co the chon so dien thoai tu Menu / Danh ba
+287	Tứ quý
+288	Chào mừng bạn đến với Avatar - Thành phố diệu kỳ
+289	Quỳ
+290	Độ bền: 
+291	Khu vực 
+292	Nông Trại là nơi trồng trọt và chăn nuôi, bạn có thể tăng thêm thu nhập
+293	Bỏ vào giỏ đồ ?
+294	3 người
+295	Caro
+296	Thời gian: 
+297	Nữ
+298	Kho của bạn đã hết thuốc tiêu chảy, xin vào cửa hàng đễ mua.
+299	Khu nhà ở
+300	Khu giải trí
+301	Bắt đầu
+302	Bạn chưa chọn bài.
+303	Cho ăn
+304	Năng ít nhất 2 lá để ăn.
+305	Giờ chúng ta sẽ rời nơi này. Bạn có thể đến đây bất cứ khi nào bạn muốn!
+306	Giá bán: 
+307	Dừng
+308	Bỏ vào rương ?
+309	Chăm sóc cây trồng
+310	Không thể kết nối, xin kiểm tra lại GPRS/3G/Wifi.
+311	Bạn có muốn bán?
+312	Không có vật phẩm ở đây
+313	Rời bàn
+314	Hãy chọn ô không có cây hoặc cây đã chết.
+315	Sau khi thu hoạch cây, vật nuôi, bạn sẽ có một khoản tiền nhỏ trong tài khoản nông trại
+316	Bạn chỉ được đánh một lá.
+317	Bắt đầu chat với 
+318	Ongame
+319	Không thể gửi tin nhắn.
+320	 tặng hoa rơi cho 
+321	Bạn có chắc muốn dừng hướng dẫn không?
+322	V.Vẻ
+323	Phong độ
+324	Bầu cua
+325	áo 
+326	Khu câu cá mập dành cho các bạn đã là cao thủ câu cá
+327	2 người
+328	Khu vực đã đầy.
+329	Bốn đôi thông
+330	Đặt số người
+331	Không đồng ý
+332	Tới trắng
+333	Bạn có thể nuôi cá trong ao này bằng cách mua cá từ cửa hàng bên ngoài
+334	Tên: 
+335	Lễ cưới của chú rể 
+336	Đặt cược
+337	Phỏm
+338	Quan hệ
+339	Rương đồ
+340	Bạn có muốn thoát không (nếu có đặt cược bạn sẽ mất tiền cược) ?
+341	Chặt heo đen
+342	Đặt tiền cược
+343	Bạn phải chấp nhận điều khoản.
+344	TK chính sang nông trại
+345	Mua
+346	Nâng cấp giỏ đồ
+347	Nâng cấp nhanh
+348	Chú rể có thể hôn Cô Dâu.
+349	Kết nối thất bại. Xin kiểm tra kết nối wifi/3g
+350	Đến bàn số..
+351	Kho của bạn đã hết thuốc, xin vào cửa hàng đễ mua.
+352	Chat
+353	Chỉ số
+354	Cửa hàng là nơi bạn mua hạt giống, vật nuôi và các vật phẩm khác
+355	Lịch sử
+356	Bạn có thể ra ATM để chuyển sang tài khoản chính để có thể dùng nhé!
+357	Tk game: 
+358	Bạn có muốn nâng cấp kho hàng không ?
+359	Để có thể câu cá bạn phải mua cần câu, mồi câu, vé câu
+360	Tặng game cho..
+361	Kho hàng
+362	Trật rồi
+363	Bạn có muốn bán
+364	Tiếp theo bạn hãy chọn hạt giống.
+365	Cấp độ chính: 
+366	Phải đặt sát tường.
+367	 với 
+368	TK Chính
+369	lượng
+370	Không cùng loại hoặc nhỏ hơn bài đang trên bàn.
+371	Chào mừng bạn đến khu mua sắm, tại đây bạn có thể thỏa thích lựa chọn cho mình những bộ thời trang đẹp mắt và cá tính.
+372	Đánh
+373	Giỏ đồ
+374	Xóa
+375	Tài khoản:
+376	Lông
+377	Số tiền cược
+378	Nấu ăn nhanh
+379	Khu Giải Trí là nơi nào nhiệt nhất thành phố. Mời bạn chọn vào nào!
+380	cho
+381	Bỏ vào rương ?
+382	Sau khi mua xong, bạn hãy chọn Đóng để rời khỏi cửa hàng
+383	Số lượng: 
+384	 đi trước.
+385	Lá bài bạn đánh không có thực.
+386	Không phải là phỏm.
+387	Thu hoạch
+388	Gieo hạt
+389	Bạn có muốn thoát game để vào mục này không?
+390	Hãy bước đến gặp người bán hàng để thử quần áo, bạn nhớ chú ý giá cả nhé!
+391	Đuổi
+392	Phòng 
+393	Phòng cao thủ
+394	Hạ Phỏm
+395	 đã thoát
+396	Nhập lại
+397	Game khác
+398	Khu câu cá lóc dành cho các bạn đã biết câu
+399	G.Rối
+400	Chào mừng bạn đến với khu câu cá.
+401	Mới
+402	ẩn
+403	Kim cương
+404	Xin chờ
+405	Hành động
+406	Hai mật khẩu không giống nhau.
+407	Tại sao bạn lại không thử mua một ít hạt giống nhỉ?
+408	Bạn muốn phá cây đang có?
+409	Giá: 
+410	Khu sinh thái
+411	Về nhà
+412	Chỉ đường
+413	Sân bay
+414	Nếu đánh lá này bạn sẽ phá phỏm
+415	Ngôn ngữ
+416	Kho của bạn đã hết thuốc bổ, xin vào cửa hàng đễ mua.
+417	Hiện tại trong người của bạn có sẵn vài hạt giống. Nhưng bạn vẫn có thể mua thêm hạt giống khác nếu thích.
+418	ngày
+419	xèng
+420	Không thể vào.
+421	Hãy nâng cấp cây khế lên càng cao, sản lượng thu hoạch sẽ càng nhiều bạn nhé!
+422	vào
+423	Quà
+424	 chính thức bắt đầu.  mời Cô Dâu và Chú rể cùng tiến về lễ đường.
+425	Menu
+426	Mất kết nối
+427	Chúng ta đã có một số hạt giống rồi!
+428	Bán
+429	Hoặc chat chữ banca nếu bạn muốn bán cá
+430	Bạn chưa nhập số seri.
+431	Quay về
+432	Bạn phải dùng số điện thoại đăng ký tài khoản để lấy mật khẩu.
+433	Đây là nhà bếp, nơi bạn có thể nấu những món ăn từ nông sản bạn thu hoạch được.
+434	Tiếng việt
+435	Nhắn tin riêng
+436	Thua
+437	Kim cương
+438	âm thanh
+439	Vào nhà bạn bè
+440	Kho của bạn đã hết thuốc cúm, xin vào cửa hàng đễ mua.
+441	Tạo nhân vật không thành công.
+442	Đây là nông trại của bạn
+443	Chào mừng bạn đến khu giải trí.
+444	ô này không có cây.
+445	Hôm nay chúng ta có mặt tại đây để cùng chúc mừng cho đám cưới của chú rể 
+446	Không vào được nông trại.
+447	Nâng cấp
+448	Thức ăn
+449	Giờ bạn có thể vào nông trại, vào hội cờ, đi mua sắm,đi câu cá, hoặc làm bất kỳ điều gì bạn thích. Cám ơn bạn đã xem hướng dẫn!
+450	ô này không có cây.
+451	Di chuyển

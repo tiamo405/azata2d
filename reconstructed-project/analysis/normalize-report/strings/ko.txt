@@ -1,0 +1,4 @@
+0	output buffer too short
+1	data not block size aligned
+2	output buffer too short for doFinal()
+3	Can't have a negative input length!

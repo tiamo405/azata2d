@@ -1,0 +1,16 @@
+0	resetTimer
+1	Bỏ KCX nếu ko bán được
+2	interval
+3	Tự động đi bán KCX + NHB
+4	autosell
+5	dropKcx
+6	Bỏ NHB nếu ko bán được
+7	Bỏ hẳn NHB
+8	Bỏ hẳn KCX
+9	Đã lưu cài đặt
+10	delKcx
+11	Đếm lại time khi bán được đá
+12	dropNhb
+13	Thời gian bán
+14	Chi tiết Auto KC
+15	delNhb

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  IDE / emulator build. Opens in IntelliJ IDEA as a Maven project and compiles with javac (Java 8 class files)
+  for running in MicroEmulator on a desktop JVM.
+  The device-compatible build (CLDC 1.1 class files with StackMaps) is ./build.sh (ECJ).
+  Offline: mvn -o package   (all plugins below are expected in ~/.m2)
+-->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>vn.lapro</groupId>
+  <artifactId>avatar-lapro-reconstructed</artifactId>
+  <version>26.11.8</version>
+  <packaging>jar</packaging>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <maven.compiler.source>8</maven.compiler.source>
+    <maven.compiler.target>8</maven.compiler.target>
+  </properties>
+
+  <dependencies>
+    <!-- Java ME APIs: compile only, provided by the phone / MicroEmulator at run time -->
+    <dependency>
+      <!-- for javax.microedition.io (Generic Connection Framework); its java.* classes are shadowed by the JDK -->
+      <groupId>javame</groupId><artifactId>cldcapi</artifactId><version>1.1</version>
+      <scope>system</scope><systemPath>${project.basedir}/lib/cldcapi11.jar</systemPath>
+    </dependency>
+    <dependency>
+      <groupId>javame</groupId><artifactId>midpapi</artifactId><version>2.0</version>
+      <scope>system</scope><systemPath>${project.basedir}/lib/midpapi20.jar</systemPath>
+    </dependency>
+    <dependency>
+      <groupId>javame</groupId><artifactId>jsr120-wma-api</artifactId><version>1.1</version>
+      <scope>system</scope><systemPath>${project.basedir}/lib/jsr120-wma-api.jar</systemPath>
+    </dependency>
+  </dependencies>
+
+  <build>
+    <resources>
+      <resource><directory>src/main/resources</directory></resource>
+    </resources>
+    <plugins>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.13.0</version>
+        <configuration>
+          <compilerArgs><arg>-nowarn</arg></compilerArgs>
+          <showWarnings>false</showWarnings>
+        </configuration>
+      </plugin>
+      <plugin>
+        <!-- no tests yet; pinned to a version present in the local repository so offline builds work -->
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-surefire-plugin</artifactId>
+        <version>3.5.4</version>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-jar-plugin</artifactId>
+        <version>3.4.1</version>
+        <configuration>
+          <archive><manifestFile>src/main/resources/META-INF/MANIFEST.MF</manifestFile></archive>
+        </configuration>
+      </plugin>
+    </plugins>
+  </build>
+</project>

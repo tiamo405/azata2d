@@ -1,0 +1,7 @@
+0	Phòng 
+1	/on/imgNumPlayer.on
+2	Đến bàn
+3	/on/imgPlay.on
+4	/on/imgkhungsoban.on
+5	/on/imgLock.on
+6	Hiện tại bạn không đủ Xèng để tham gia màn chơi, bạn có muốn nạp thêm Xèng không?

@@ -1,0 +1,1 @@
+0	/race/popup/tile0.png

@@ -1,0 +1,5 @@
+0	Cài đặt auto
+1	Nâng tự động
+2	Bạn có muốn ghép 
+3	Nhấp 1 cái thôi
+4	tho.kim.hoan

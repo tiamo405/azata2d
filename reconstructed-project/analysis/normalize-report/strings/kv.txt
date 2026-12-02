@@ -1,0 +1,10 @@
+0	smallRed
+1	number
+2	arial
+3	normal
+4	border
+5	/font.av
+6	big
+7	black
+8	smallYellow
+9	/font/

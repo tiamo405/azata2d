@@ -1,0 +1,21 @@
+0	.00
+1	NX
+2	;interface=wifi
+3	microedition.platform
+4	đăng nhập quá nhanh
+5	RIM
+6	BlackBerry
+7	socket://
+8	BlackBerry
+9	.0
+10	;deviceside=true
+11	/main.av
+12	NokiaN7
+13	 \n
+14	 - 
+15	bpa
+16	.000
+17	icon_chat
+18	ABC
+19	 ?
+20	 - 

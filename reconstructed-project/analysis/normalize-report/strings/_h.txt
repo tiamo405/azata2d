@@ -1,0 +1,9 @@
+0	st
+1	Quay tiếp
+2	Dừng quay
+3	/dialLucky.av
+4	 xp
+5	Menu
+6	cb
+7	sq
+8	xp

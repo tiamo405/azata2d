@@ -1,0 +1,22 @@
+0	enabled
+1	Chọn cửa
+2	Bệt tối thiểu
+3	Mức cược
+4	Bật
+5	streakMin
+6	takeProfit
+7	martMultPct
+8	Đi tiền
+9	Cài đặt auto Tài Xỉu
+10	Auto
+11	sideMode
+12	moneyMode
+13	Đã lưu cài đặt
+14	Số ván (0 = vô hạn)
+15	stopLoss
+16	maxRounds
+17	Hệ số gấp thếp (%)
+18	Dừng khi thua liên tiếp
+19	Tắt
+20	betAmount
+21	Chốt lời

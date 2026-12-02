@@ -1,0 +1,15 @@
+0	Tự động mua cần câu
+1	Đi mua cần câu nè!
+2	Tự động tìm chỗ ngồi phù hợp..
+3	Mua vé câu cá
+4	Unsupported fishing map: 
+5	Full Place
+6	Không đủ xu để mua vé câu cá lóc!
+7	Tự động dùng cần câu
+8	Không còn chỗ ngồi, đang đổi khu..
+9	Quay lại chỗ câu cá
+10	Tài khoản của bạn chưa đăng ký dịch vụ auto câu cá nên không thể sử dụng chức năng này!
+11	Quay lại chỗ câu cá
+12	Không đủ lượng để mua vé câu cá mập!
+13	Lượng còn quá ít! Không thể mua cần câu
+14	Xu còn quá ít! Không thể mua cần câu

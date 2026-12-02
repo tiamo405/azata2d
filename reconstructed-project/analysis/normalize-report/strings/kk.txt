@@ -1,0 +1,4 @@
+0	last block incomplete in decryption
+1	Can't have a negative input length!
+2	output buffer too short
+3	output buffer too short

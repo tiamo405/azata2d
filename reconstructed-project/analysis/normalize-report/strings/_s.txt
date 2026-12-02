@@ -1,0 +1,46 @@
+0	10 ván gần nhất
+1	Auto: 
+2	Đang tự tải, chờ giây lát...
+3	 giây
+4	Dừng auto
+5	Trạng thái ván chơi
+6	Xu: 
+7	Bật
+8	bệt
+9	Bắt đầu auto
+10	Cửa: 
+11	 (
+12	AUTO TÀI XỈU
+13	 (
+14	Thời gian chờ
+15	Tiền: 
+16	Xu kiếm được: --
+17	đặt
+18	Đã bật auto Tài Xỉu.
+19	Xu: --
+20	Dừng auto
+21	%)
+22	...
+23	Đã dừng auto Tài Xỉu.
+24	Còn 
+25	còn lại
+26	Bật
+27	Tắt
+28	Tài: 
+29	Tắt
+30	Cầu 
+31	Bắt đầu auto
+32	Thời gian chờ
+33	Chưa có dữ liệu ván Tài Xỉu
+34	%)
+35	Xu kiếm được: 
+36	thời gian
+37	Trạng thái ván chơi
+38	Cửa: 
+39	Auto: 
+40	Xỉu: 
+41	...
+42	Tiền: 
+43	Cài đặt
+44	Cầu: chưa rõ
+45	Bạn đã đặt: 

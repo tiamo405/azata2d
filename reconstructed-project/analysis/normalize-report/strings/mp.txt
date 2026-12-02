@@ -1,0 +1,43 @@
+0	Bấm một phím để đặt làm phím nóng...
+1	Hướng dẫn sử dụng
+2	speed
+3	Xóa hết
+4	Bấm một phím để thêm làm bước 
+5	Đã xóa macro
+6	Bạn có muốn mua 1 viên kim cương hy vọng với giá 3000 xu?
+7	Phím nóng: 
+8	Thêm bước
+9	Đã lưu cài đặt
+10	Chưa có bước nào — thêm bước trước
+11	(chưa có bước nào)
+12	Auto trả lời: 
+13	Cài đặt
+14	Auto click
+15	Bạn có muốn mua 1 viên kim cương tím với giá 9000 xu?
+16	giây
+17	Danh sách bước:
+18	/DataVQBD
+19	Đang phát macro
+20	Nhập vào tốc độ\nSố càng nhỏ tốc độ càng nhanh
+21	Quảng nghỉ
+22	Phím 
+23	Đã lưu cài đặt
+24	autoclick
+25	Đã dừng macro
+26	Cài đặt nội dung
+27	Quay lại
+28	Đổi phím nóng
+29	listnpc
+30	Auto chat
+31	Đã thêm bước: 
+32	chỉ có thể thực hiện từ khu
+33	Quá trình bán đá đang diễn ra. Bấm OK để kết thúc quá trình bán đá
+34	Phát/Dừng
+35	Nội dung được cách nhau bởi ký tự /n\nVD: Trần Đức Huy/nLAPRO/nAvatar/nTeamobi
+36	listacc
+37	Trò chơi bắt đầu
+38	Chờ sau bước (ms)
+39	Đã đặt phím nóng: 
+40	Tốc độ
+41	 bước
+42	Số ms chờ phải là số

@@ -1,0 +1,10 @@
+0	Missing value.
+1	 at character 
+2	Unclosed comment.
+3	,:]}/\\"[{;=#
+4	 of 
+5	false
+6	null
+7	Substring bounds error
+8	true
+9	Unterminated string

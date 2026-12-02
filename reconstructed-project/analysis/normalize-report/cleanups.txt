@@ -1,0 +1,46 @@
+identity helpers: 96 methods, 2063 calls inlined: [_1.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _5.a(Ljava/io/IOException;)Ljava/io/IOException;, _6.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _b.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _c.a(Ljava/io/IOException;)Ljava/io/IOException;, _e.a(Ljava/io/IOException;)Ljava/io/IOException;, _h.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _l.a(Ljava/io/IOException;)Ljava/io/IOException;, _o.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _p.a(Lkd;)Lkd;, _q.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _s.a(Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;, _t.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _u.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _v.a(Ljava/lang/Exception;)Ljava/lang/Exception;, _y.a(Ljava/lang/Exception;)Ljava/lang/Exception;, a.a(Ljava/lang/Exception;)Ljava/lang/Exception;, c0.a(Ljava/lang/Exception;)Ljava/lang/Exception;, c4.a(Ljava/lang/Exception;)Ljava/lang/Exception;, cm.a(Ljava/lang/Exception;)Ljava/lang/Exception;, co.a(Ljava/lang/NumberFormatException;)Ljava/lang/NumberFormatException;, cp.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, d5.a(Ljava/lang/Exception;)Ljava/lang/Exception;, d8.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, d9.a(Ljava/lang/Exception;)Ljava/lang/Exception;, da.a(Ljava/io/IOException;)Ljava/io/IOException;, dc.a(Ljava/lang/Exception;)Ljava/lang/Exception;, dn.a(Ljava/lang/Exception;)Ljava/lang/Exception;, e2.a(Ljava/lang/Exception;)Ljava/lang/Exception;, e3.a(Ljava/lang/Exception;)Ljava/lang/Exception;, e5.a(Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;, e7.a(Ljava/lang/Exception;)Ljava/lang/Exception;, ec.a(Ljava/lang/Exception;)Ljava/lang/Exception;, ed.a(Ljava/lang/Exception;)Ljava/lang/Exception;, eg.a(Ljava/lang/Exception;)Ljava/lang/Exception;, eh.a(Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;, el.a(Ljava/io/IOException;)Ljava/io/IOException;, ez.a(Ljava/lang/Exception;)Ljava/lang/Exception;, g.a(Ljava/lang/Exception;)Ljava/lang/Exception;, hx.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, i.a(Ljava/lang/Exception;)Ljava/lang/Exception;, j.a(Ljava/lang/Exception;)Ljava/lang/Exception;, k4.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, k9.a(Ljava/lang/Exception;)Ljava/lang/Exception;, ka.a(Ljava/lang/Exception;)Ljava/lang/Exception;, kh.a(Ljava/lang/Exception;)Ljava/lang/Exception;, kj.a(Ljava/lang/Exception;)Ljava/lang/Exception;, kk.b(Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;, ko.a(Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;, kq.a(Ljava/lang/Exception;)Ljava/lang/Exception;, ku.a(Lkd;)Lkd;, kv.a(Ljava/lang/Exception;)Ljava/lang/Exception;, lb.a(Ljava/lang/Exception;)Ljava/lang/Exception;, m6.a(Ljava/lang/Exception;)Ljava/lang/Exception;, m9.a(Ljava/lang/Exception;)Ljava/lang/Exception;, mj.a(Lkd;)Lkd;, mq.a(Ljava/lang/Exception;)Ljava/lang/Exception;, o.a(Ljava/lang/Exception;)Ljava/lang/Exception;, qf.a(Ljava/lang/Exception;)Ljava/lang/Exception;, ql.a(Ljava/lang/Exception;)Ljava/lang/Exception;, qm.a(Ljava/lang/Exception;)Ljava/lang/Exception;, qz.a(Ljava/lang/RuntimeException;)Ljava/lang/RuntimeException;, r.a(Ljava/lang/Exception;)Ljava/lang/Exception;, s1.a(Ljava/lang/Exception;)Ljava/lang/Exception;, s4.a(Ljava/lang/Exception;)Ljava/lang/Exception;, s7.a(Ljava/lang/Exception;)Ljava/lang/Exception;, s9.a(Ljava/lang/Exception;)Ljava/lang/Exception;, s_.a(Ljava/lang/Exception;)Ljava/lang/Exception;, sa.a(Ljava/lang/Exception;)Ljava/lang/Exception;, sj.a(Ljava/lang/Exception;)Ljava/lang/Exception;, sk.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, sm.a(Ljava/lang/Exception;)Ljava/lang/Exception;, sx.a(Ljava/lang/Exception;)Ljava/lang/Exception;, t1.a(Ljava/lang/Exception;)Ljava/lang/Exception;, t6.a(Ljava/lang/Exception;)Ljava/lang/Exception;, t8.a(Ljava/lang/RuntimeException;)Ljava/lang/RuntimeException;, ti.a(Ljava/lang/Exception;)Ljava/lang/Exception;, tn.a(Ljava/lang/Exception;)Ljava/lang/Exception;, tr.a(Lkd;)Lkd;, tv.a(Ljava/lang/Exception;)Ljava/lang/Exception;, u3.a(Lkd;)Lkd;, uu.a(Lkd;)Lkd;, v_.a(Lkd;)Lkd;, vh.a(Ljava/lang/Exception;)Ljava/lang/Exception;, vl.a(Ljava/lang/Exception;)Ljava/lang/Exception;, vn/lapro/GameMidlet.a(Ljava/lang/Exception;)Ljava/lang/Exception;, vo.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, vu.a(Lkd;)Lkd;, vv.a(Lkd;)Lkd;, w5.a(Ljava/lang/Exception;)Ljava/lang/Exception;, w9.a(Ljava/lang/Exception;)Ljava/lang/Exception;, wd.a(Ljava/lang/Exception;)Ljava/lang/Exception;, wm.a(Ljava/lang/InterruptedException;)Ljava/lang/InterruptedException;, ww.a(Ljava/lang/Exception;)Ljava/lang/Exception;, wx.a(Ljava/lang/Exception;)Ljava/lang/Exception;, z.a(Ljava/lang/IllegalArgumentException;)Ljava/lang/IllegalArgumentException;]
+rethrow-only handlers removed: 2063
+<clinit> of _0 (2 returns) moved to clinit_()
+<clinit> of _x (2 returns) moved to clinit_()
+<clinit> of co (2 returns) moved to clinit_()
+<clinit> of f (2 returns) moved to clinit_()
+<clinit> of kh (5 returns) moved to clinit_()
+  widened sp.I([BI)V
+  widened sp.x(J)V
+  widened sp.y()V
+final dropped on 712 fields; 3 overriding methods widened
+stage 1: GameMidlet.r() -> 40, j() -> 0: 1 reads in 1 methods, 4 constant branches folded
+stage 2 (assuming I): _9.J() -> null: 1 reads in 1 methods, 1 constant branches folded
+stage 3 (assuming I): _j.R() -> false, _j.c() -> true: 223 reads in 223 methods, 1378 constant branches folded
+stages 2+3 proven: after folding under I, _9.S and _j.B are reachable only from their own <clinit>
+  direct throw kd at lb.n(I)Ljava/lang/String; insn 15
+  direct throw kd at lb.R()C insn 21
+  direct throw kd at lb.Z()Ljava/lang/Object; insn 27
+  direct throw kd at lb.Z()Ljava/lang/Object; insn 186
+  direct throw sf at m1.j([B)I insn 34
+  direct throw sf at m1.j([B)I insn 51
+  direct throw kd at qk.<init>(Llb;)V insn 9
+  direct throw kd at qk.<init>(Llb;)V insn 65
+  direct throw kd at qk.h(I)Ljava/lang/Object; insn 19
+  direct throw kd at qk.V(I)Lt6; insn 25
+  direct throw java/lang/InterruptedException at qz.J(IJ)V insn 8
+  direct throw kd at t6.<init>(Llb;)V insn 9
+  direct throw kd at t6.<init>(Llb;)V insn 22
+  direct throw kd at t6.<init>(Llb;)V insn 55
+  direct throw kd at t6.<init>(Llb;)V insn 87
+  direct throw kd at t6.O(Ljava/lang/String;)Ljava/lang/Object; insn 20
+  direct throw kd at t6.G(Ljava/lang/String;)Z insn 48
+  direct throw kd at t6.y(Ljava/lang/String;)D insn 103
+  direct throw kd at t6.y(Ljava/lang/String;)D insn 120
+  direct throw kd at t6.O(Ljava/lang/String;)I insn 85
+  direct throw kd at t6.V(Ljava/lang/String;)Lqk; insn 26
+  direct throw kd at t6.D(Ljava/lang/String;)Lt6; insn 26
+  direct throw kd at t6.f(Ljava/lang/String;)J insn 87
+  direct throw kd at t6.m(Ljava/lang/Object;)Ljava/lang/String; insn 6
+  direct throw kd at t6.g(Ljava/lang/String;Ljava/lang/Object;)Lt6; insn 6
+  direct throw kd at t6.G(Ljava/lang/Object;)V insn 19
+  direct throw kd at t6.G(Ljava/lang/Object;)V insn 39
+  direct throw kd at t6.y(Ljava/lang/Object;)Ljava/lang/String; insn 37
+  direct throw kd at t6.y(Ljava/lang/Object;)Ljava/lang/String; insn 61
+throws inference: 4 rounds, 90 methods declare checked exceptions
+-- problems

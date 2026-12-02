@@ -1,0 +1,7 @@
+0	Khóa 120p
+1	Point full map
+2	Chơi đồ
+3	Khóa 600p
+4	Khóa 30p
+5	Khóa 5p
+6	Khóa 60p

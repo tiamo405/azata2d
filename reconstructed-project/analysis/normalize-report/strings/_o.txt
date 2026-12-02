@@ -1,0 +1,6 @@
+0	/effect.av
+1	Auto đánh: 
+2	hand
+3	avatarTileMap
+4	Auto hôn: 
+5	avatarTileMap

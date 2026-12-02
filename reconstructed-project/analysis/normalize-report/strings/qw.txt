@@ -1,0 +1,3 @@
+0	server response: 
+1	Có lỗi xảy ra!
+2	message

@@ -1,0 +1,63 @@
+0	iB
+1	Không có việc gì làm.
+2	Avatar LAPRO v
+3	het thuoc case=
+4	Không có việc gì làm.
+5	onOpenLand: 
+6	Đang mua vật phẩm...
+7	Không thể sử dụng chức năng này tại nông trại của người khác.
+8	Đã chăm sóc xong.
+9	Đăng xuất
+10	 đơn vị hồ cá
+11	aaaaaaaaaa: 
+12	buyLand
+13	id care=
+14	quick-buy-products
+15	 đơn vị nông trại
+16	Không thể sử dụng chức năng này tại nông trại của người khác.
+17	Có lỗi xảy ra.
+18	Đang chăm sóc vật nuôi...
+19	Quảng nghỉ
+20	cut
+21	Thu tim: 
+22	quick-care
+23	Phân trung cấp
+24	 case 
+25	Có lỗi xảy ra.
+26	/farm.av
+27	Phâm giảm 15p
+28	Phân Siêu Cấp
+29	Trồng từ ô:
+30	OK
+31	 ngày
+32	, 
+33	Em chưa lớn mà anh.
+34	Chăm cho bạn bè
+35	focus
+36	    
+37	CANCEL
+38	Thời gian sống: 
+39	, 
+40	Tưới nước
+41	vp
+42	    
+43	Bón phân
+44	Tự động đi bán đá
+45	wg
+46	Trồng từ ô:
+47	MIDlet-Version
+48	Chăm sóc hết
+49	Đang chăm sóc cây trồng...
+50	/farm.av
+51	Báo danh: 
+52	Phâm giảm 30p
+53	Bán 
+54	Tự động bỏ NHB
+55	Auto diamond config
+56	Tự động bỏ KCX
+57	coin
+58	Chuyển tài khoản
+59	Phâm giảm 60p
+60	Được chia sẻ tại avt.ezway.mobi
+61	Không thể mua hạt giống.
+62	tc

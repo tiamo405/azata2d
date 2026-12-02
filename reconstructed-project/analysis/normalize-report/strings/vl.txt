@@ -1,0 +1,13 @@
+0	answer
+1	answer
+2	time
+3	UTF-8
+4	Kết nối thất bại hãy kiểm tra lại internet
+5	question
+6	Có lỗi xảy ra!
+7	UTF-8
+8	question
+9	vietnam
+10	_getAvData
+11	english
+12	Đã lấy xong dữ liệu cô giáo

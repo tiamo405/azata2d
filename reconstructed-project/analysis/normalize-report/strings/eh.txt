@@ -1,0 +1,3 @@
+0	Illegal character in Base64 encoded data.
+1	Length of Base64 encoded input string is not a multiple of 4.
+2	Illegal character in Base64 encoded data.

@@ -1,0 +1,3 @@
+0	getFishing
+1	Có lỗi xảy ra!
+2	_getFishing

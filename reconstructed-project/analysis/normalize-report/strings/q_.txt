@@ -1,0 +1,28 @@
+0	Khu vực câu cá
+1	Tự bỏ
+2	Mồi câu cần mua
+3	Tự mua vé câu
+4	Mồi cơm
+5	Cần câu sắt
+6	Không
+7	Tự mua cần câu
+8	Cài đặt nâng cao
+9	zone
+10	Khu cá rô
+11	Auto bán
+12	Kim cương xanh
+13	Khu cá mập
+14	rod
+15	Đã lưu cài đặt
+16	Lọc cá chép vàng
+17	bait
+18	Chi tiết Auto Fish
+19	ticket
+20	Cần câu VIP
+21	Khu cá lóc
+22	diamond
+23	Trứng kiến
+24	Mồi trùng
+25	Lưu ý
+26	keepYellow
+27	Cần câu tre

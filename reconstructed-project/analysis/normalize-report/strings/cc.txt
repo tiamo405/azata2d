@@ -1,0 +1,6 @@
+0	diamond
+1	bait
+2	rod
+3	keepYellow
+4	zone
+5	ticket

@@ -1,0 +1,9 @@
+0	/farm.av
+1	ServerNap:
+2	http://
+3	coin
+4	@username
+5	napthe:
+6	ServerNap:
+7	napthe:
+8	: 

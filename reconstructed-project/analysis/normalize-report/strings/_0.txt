@@ -1,0 +1,3 @@
+0	/lg.png
+1	Đang chờ lấy dữ liệu hệ thống
+2	avatarSV

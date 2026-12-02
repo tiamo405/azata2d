@@ -1,0 +1,4 @@
+0	dataMap
+1	map
+2	NPC đang ở trong khu vực hiện tại
+3	maxArea

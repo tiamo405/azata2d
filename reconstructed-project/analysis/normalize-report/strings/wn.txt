@@ -1,0 +1,10 @@
+0	, sell=
+1	null
+2	Tile{
+3	, price=
+4	, name='
+5	, IDPart=
+6	, 
+7	follow=
+8	, zOrder=
+9	, idIcon=

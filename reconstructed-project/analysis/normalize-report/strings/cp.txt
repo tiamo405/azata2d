@@ -1,0 +1,2 @@
+0	Auto nâng cấp vật phẩm đang chạy! Bấm OK để tắt auto\nSố lần đã nâng: 
+1	Chúc mừng bạn đã nâng cấp thành công\nSố lần đã nâng: 

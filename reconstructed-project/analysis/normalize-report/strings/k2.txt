@@ -1,0 +1,6 @@
+0	3. Quay lại đây và bấm nút tạo ảnh\n
+1	1. Mở rương người, rương đồ, rương nhà, rương kho (nếu có). Thằng nào không mở rương thì thiếu items ráng chịu, đừng có kêu\n
+2	Làm lần lượt các bước sau
+3	4. Sau khi tạo ảnh thành công thì sẽ có link ảnh, các vào link rồi tải ảnh về là được ^^\n
+4	2. Vào nông trại\n
+5	Hướng dẫn

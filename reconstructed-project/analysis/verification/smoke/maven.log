@@ -1,0 +1,234 @@
+arguments [[vn.lapro.GameMidlet]]
+	  org.microemu.app.Main.main(Main.java:1031)
+Loading MIDlet class vn/lapro/GameMidlet of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/vo of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/vs of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/vz of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/tn of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mr of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mx of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_m of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/__ of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/sk of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/ta of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/qu of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/cx of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/wz of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/t1 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_z of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_j of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/d9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/w1 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_w of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/hm of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_6 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kd of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mb of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mq of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/m8 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/t_ of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/tj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_t of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/m6 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_4 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_a of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/m0 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/li of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/uo of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mp of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kv of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/cs of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kq of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/t of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mi of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/dx of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/d1 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/q5 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_i of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_v of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/qq of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/m9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mg of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/th of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/dj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_1 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/k9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/d_ of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/td of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/ck of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/uc of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/w9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/v0 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/co of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/k4 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/cv of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_0 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_l of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_q of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mn of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_7 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_u of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_f of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_g of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_r of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_c of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_y of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/s9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/el of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_o of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/qb of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kn of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/tt of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/tr of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mh of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mf of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/ed of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/mv of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_k of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/u9 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/uj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/ee of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kf of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/to of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/q4 of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/qk of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/dh of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/kz of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/vw of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/ka of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/sy of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/qs of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/sj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/hj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/_h of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/v of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+Loading MIDlet class vn/lapro/wj of version 52
+	  org.microemu.app.classloader.ChangeCallsClassVisitor.visit(ChangeCallsClassVisitor.java:68)
+notifyDestroyed
+	  org.microemu.app.Common.notifyDestroyed(Common.java:182)
+Message: info: MIDlet requests that the device handle the following URL: Không thể lấy dữ liệu, auto không thể dùng được!
+	  org.microemu.app.Main$1$1.run(Main.java:208)
+destroyMIDletContext
+	  org.microemu.app.Common.destroyMIDletContext(Common.java:189)
+wait thread [MIDletThread-0] end
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:142)
+MIDlet thread [MIDletThread-0] still running
+	at java.base@17.0.21.0.3/java.lang.Object.wait(Native Method)
+	at java.base@17.0.21.0.3/java.lang.Object.wait(Object.java:338)
+	at app//org.microemu.device.ui.EventDispatcher.serviceRepaints(EventDispatcher.java:155)
+	at app//javax.microedition.lcdui.Display.serviceRepaints(Display.java:603)
+	at app//javax.microedition.lcdui.Canvas.serviceRepaints(Canvas.java:167)
+	at vn.lapro.vo.run(vo.java:716)
+	at java.base@17.0.21.0.3/java.lang.Thread.run(Thread.java:840)
+	at app//org.microemu.app.util.MIDletThread.run(MIDletThread.java:99)
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:151)
+this thread [MIDletThread-0] was created from vn.lapro.vo.J(vo.java:409)
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:153)
+all 2 thread(s) finished
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:162)

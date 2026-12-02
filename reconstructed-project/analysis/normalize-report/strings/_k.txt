@@ -1,0 +1,6 @@
+0	ptwban
+1	Đã bỏ chặn chat 
+2	Số lượng: 
+3	ptwlktreo
+4	ptwlock
+5	Đã chặn chat 

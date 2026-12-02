@@ -1,0 +1,263 @@
+# classes compared: 519, methods compared: 3138, identical fingerprints: 3012, count-only differences: 103, reference-set mismatches: 23, structural differences: 1
+COUNT-ONLY	vn/lapro/GameMidlet.<init>()V	get vn/lapro/GameMidlet.a_vo 3->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/_2	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/_2.y(Ljavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+COUNT-ONLY	vn/lapro/_6.K(II)V	get vn/lapro/vo.J 2->4; 
+COUNT-ONLY	vn/lapro/_6.K(ILjava/util/Vector;Ljava/util/Vector;BBSI)V	get vn/lapro/GameMidlet.a_m6 11->12; 
+COUNT-ONLY	vn/lapro/_6.q(BI)V	get vn/lapro/GameMidlet.a_m6 7->8; 
+CLINIT-AS-CONSTANTS	vn/lapro/_7	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/_7.y(Ljavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/_8	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/_b	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/_d.i()V	get vn/lapro/_d.sW 26->28; put vn/lapro/m8.V 2->1; 
+MISMATCH	vn/lapro/_e.v(IIILjavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/_f	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/_h.n(Ljava/util/Vector;Lvn/lapro/m6;I)V	get vn/lapro/m6.kQ 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/_i	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/_k.i()V	get vn/lapro/_k.f_shortArr 4->5; 
+MISMATCH	vn/lapro/_l.i()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/_n	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/_o.K(II)V	get vn/lapro/vo.J 2->4; 
+MISMATCH	vn/lapro/_o.j(II)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_o.k(Lvn/lapro/m5;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+COUNT-ONLY	vn/lapro/_p.G([Ljavax/microedition/lcdui/Image;)V	get vn/lapro/GameMidlet.a_m6 1->2; get vn/lapro/m6.kK 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/_q	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/_r	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/_t.K(II)V	get vn/lapro/vo.J 2->4; 
+COUNT-ONLY	vn/lapro/_u.K(II)V	get vn/lapro/vo.J 2->4; 
+MISMATCH	vn/lapro/_v.<init>()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.E(I)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.L()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.Z(I)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.e()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.l()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/_v.v(Ljavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+COUNT-ONLY	vn/lapro/_y.K(II)V	get vn/lapro/vo.J 3->5; 
+COUNT-ONLY	vn/lapro/_z.h()V	get vn/lapro/vo.Gx 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/c	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/c1	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/c8	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/c_.run()V	get vn/lapro/c_.T 1->2; get vn/lapro/t0.w_dp 1->2; 
+COUNT-ONLY	vn/lapro/ca.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/cb	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cc	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cd	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/cd.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/ce	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cg	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cl	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cm	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/cm.l()V	get vn/lapro/vo.J 4->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/cp	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/cp.run()V	put vn/lapro/we.Q 4->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/cr	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cs	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ct	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/cz	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/d7	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/d9.g([I)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;, str []]	only rebuilt: []
+MISMATCH	vn/lapro/d9.i()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/d9.v(Ljavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+MISMATCH	vn/lapro/d9.y(Ljava/lang/String;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/da	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/dc	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/dc.l()V	get vn/lapro/vo.J 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/dd	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/de	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/dh	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/dk.run()V	get vn/lapro/dc.G 1->2; get vn/lapro/dk.B 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/dn	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/dn.l()V	get vn/lapro/vo.J 4->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/dp	only stores constants now held in ConstantValue attributes
+METHOD	vn/lapro/dv.<init>()V	extra
+CLINIT-AS-CONSTANTS	vn/lapro/dx	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/dz	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/e0.l()V	get vn/lapro/vo.J 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/e2	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/e3.L(Lvn/lapro/t6;)V	get vn/lapro/t1.F 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/e8	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/e9.l()V	get vn/lapro/vo.J 1->2; 
+COUNT-ONLY	vn/lapro/ef.l()V	get vn/lapro/vo.J 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/el	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ep	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/ep.B(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.B(III)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/ep.P(IB)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.U(III)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/ep.W(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.X(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.X(Lvn/lapro/ul;I)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.b(SBI)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/ep.d(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/ep.n(II)V	get vn/lapro/el.R 2->3; 
+CLINIT-AS-CONSTANTS	vn/lapro/er	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ev	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ew	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/ey.l()V	get vn/lapro/cb.q_vu 3->6; get vn/lapro/ey.w_cb 3->6; get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/g	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/h1	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ha	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/i	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/i.C(Lvn/lapro/hj;)V	get vn/lapro/_5.Nz 15->17; 
+CLINIT-AS-CONSTANTS	vn/lapro/j	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/j.l()V	get vn/lapro/vo.J 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/k2	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/k_	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ka	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/kb	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/kc	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/kh.l()V	only original: []	only rebuilt: [get vn/lapro/kh.D, get vn/lapro/kh.M, get vn/lapro/kh.T, get vn/lapro/kh.b_Command, get vn/lapro/kh.f_Command]
+CLINIT-AS-CONSTANTS	vn/lapro/kk	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/kl.run()V	get vn/lapro/j.I 1->2; get vn/lapro/kl.X 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/ko	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/ks.e(Ljava/lang/String;)V	get vn/lapro/d5.E 4->5; get vn/lapro/d5.G 1->2; get vn/lapro/d5.K 1->2; get vn/lapro/d5.p_int 2->3; 
+COUNT-ONLY	vn/lapro/ks.q(Z)V	get vn/lapro/d5.E 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/kx	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/l4	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/l4.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/lb	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ld	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/lf	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/lj	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/lo	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/lq.y()V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/m0	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/m0.V(Ljavax/microedition/lcdui/Graphics;)V	only original: [call java/lang/Object.getClass()Ljava/lang/Class;]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/m1	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/m6.S()V	get vn/lapro/m8.Y 4->5; get vn/lapro/st.S 3->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/m8	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/me	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mj	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mm	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mn	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mo	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mq	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ms	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mu	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mv	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/mz	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/n	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/p	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/q7	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qa	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/qd.l()V	get vn/lapro/vo.J 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/qg	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qh	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qk	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ql	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/ql.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/qm	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qn	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/qn.run()V	get vn/lapro/qn.w_cr 8->18; 
+CLINIT-AS-CONSTANTS	vn/lapro/qo	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qt	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/qw	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/qy.l()V	get vn/lapro/qy.W 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/qz	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/r.run()V	only original: [get vn/lapro/r.U]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/s1	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/s3	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/s5.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/s6	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/s9.m(Ljava/lang/String;Z)V	only original: [get vn/lapro/s9.X]	only rebuilt: []
+CLINIT-AS-CONSTANTS	vn/lapro/sa	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/sa.C(Ljava/lang/String;)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.D()V	get vn/lapro/el.R 13->24; 
+COUNT-ONLY	vn/lapro/sa.F(IBI)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.F(IBIB)V	get vn/lapro/el.R 4->7; 
+COUNT-ONLY	vn/lapro/sa.H()V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.R(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.R(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.U(IBLjava/lang/String;)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.U(SB)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.W(BLjava/lang/String;)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.a(ILjava/lang/String;)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.c(IIS)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.f(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.i(SI)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.m(S)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.o(ILjava/lang/String;)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.o(Ljava/lang/String;Ljava/lang/String;)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.p(BS)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sa.s(Ljava/lang/String;Ljava/lang/String;)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sa.u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V	get vn/lapro/el.R 3->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/sb	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/sd.l()V	get vn/lapro/sd.k_wx 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/se	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/sh	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/si	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/sj	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/sj.L(Ljava/lang/String;II)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sj.N(IIIIII)V	get vn/lapro/el.R 6->11; 
+COUNT-ONLY	vn/lapro/sj.e([SI)V	get vn/lapro/el.R 4->7; 
+COUNT-ONLY	vn/lapro/sj.f(Lvn/lapro/m5;)V	get vn/lapro/el.R 4->7; 
+COUNT-ONLY	vn/lapro/sj.i(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sj.t(Lvn/lapro/m5;)V	get vn/lapro/el.R 4->7; 
+CLINIT-AS-CONSTANTS	vn/lapro/sp	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/sr	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/sr.A(I)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sr.B(II)V	get vn/lapro/el.R 4->7; 
+COUNT-ONLY	vn/lapro/sr.C(III)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sr.E(Z[B)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sr.P(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sr.Z(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sr.c(IZ)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sr.k(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sr.m(IIII)V	get vn/lapro/el.R 4->7; 
+COUNT-ONLY	vn/lapro/sr.n(III)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sr.v(III)V	get vn/lapro/el.R 3->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/sv	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/sw	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/sx	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/sx.J(BBLjava/lang/String;)V	get vn/lapro/el.R 3->5; 
+COUNT-ONLY	vn/lapro/sx.M([II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sx.U([B)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sx.m(II)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/sx.n(BB)V	get vn/lapro/el.R 2->3; 
+COUNT-ONLY	vn/lapro/t0.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/t3	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/t6.M(Ljava/lang/Object;II)Ljava/lang/String;	call vn/lapro/t6.m(Ljava/lang/Object;)Ljava/lang/String; 1->4; str null 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/t8	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/t9.l()V	get vn/lapro/t9.t_n 5->9; 
+CLINIT-AS-CONSTANTS	vn/lapro/tc	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/te	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/tq	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/tr.G(Ljavax/microedition/lcdui/Graphics;)V	get vn/lapro/to.e_qk 2->3; 
+CLINIT-AS-CONSTANTS	vn/lapro/tv	only stores constants now held in ConstantValue attributes
+MISMATCH	vn/lapro/tv.j(Ljava/lang/String;)Ljava/lang/String;	only original: [call vn/lapro/sz.e()I, call vn/lapro/sz.r([BI)I]	only rebuilt: [call vn/lapro/sp.e()I, call vn/lapro/sp.r([BI)I]
+CLINIT-AS-CONSTANTS	vn/lapro/tz	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/u.run()V	get vn/lapro/u.S 1->2; get vn/lapro/wt.k_sv 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/u2	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/u5	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/u8	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/ub	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/uf	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/um	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/un	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/uq	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/uw	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/uy	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/v	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/v6	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/v_	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/v_.X(Ljava/lang/String;)V	get vn/lapro/to.e_qk 2->3; 
+CLINIT-AS-CONSTANTS	vn/lapro/vd	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/vg.l()V	get vn/lapro/vg.X 3->5; 
+CLINIT-AS-CONSTANTS	vn/lapro/vh	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/vl	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/vo.run()V	get vn/lapro/h4.H 5->7; get vn/lapro/vo.g_h4 2->3; 
+CLINIT-AS-CONSTANTS	vn/lapro/vt	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/w	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/w1	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/w3	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/wd	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/wf	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/wg.j()I	get vn/lapro/_j.i_int 1->2; 
+CLINIT-AS-CONSTANTS	vn/lapro/wi	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/wk	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/wn	only stores constants now held in ConstantValue attributes
+CLINIT-AS-CONSTANTS	vn/lapro/wp	only stores constants now held in ConstantValue attributes
+COUNT-ONLY	vn/lapro/wt.l()V	get vn/lapro/vo.J 2->4; 
+COUNT-ONLY	vn/lapro/ww.L()V	get vn/lapro/m9.r_int 3->5; 
+COUNT-ONLY	vn/lapro/x.l()V	get vn/lapro/vo.J 2->4; 
+CLINIT-AS-CONSTANTS	vn/lapro/z	only stores constants now held in ConstantValue attributes

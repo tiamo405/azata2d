@@ -1,0 +1,3 @@
+0	Auto đang chạy (đã nâng 
+1	Auto nâng cấp item đang chạy! Bấm OK để tắt auto
+2	 lần). Bấm OK để tắt.

@@ -1,0 +1,8 @@
+0	Avatar/nTeamobi
+1	autochat
+2	Cài đặt
+3	 auto chat!
+4	Đã 
+5	/n
+6	delay
+7	text

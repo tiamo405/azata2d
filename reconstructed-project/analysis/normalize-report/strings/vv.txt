@@ -1,0 +1,15 @@
+0	 - Thẻ quay
+1	generateImage
+2	balance
+3	xu
+4	level
+5	farming
+6	 - Đá ngũ sắc
+7	 - Thẻ fan
+8	luong
+9	newItems
+10	https://img.ezway.mobi/api/generate
+11	name
+12	luongKhoa
+13	details
+14	container

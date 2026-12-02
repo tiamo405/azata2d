@@ -1,0 +1,19 @@
+0	pattern
+1	đúng
+2	thành công
+3	đã biến hình thành Kirby
+4	mừng bạn đã bán được
+5	Bạn có muốn biến hình tiếp nữa không?
+6	number
+7	phải có vé câu cá mập để được câu cá
+8	ServerNoticeHandler.handle 
+9	sai
+10	pin không chính xác
+11	Quay từ từ
+12	nhập mã pin
+13	number
+14	hết
+15	mua được một viên kim cương xanh
+16	pin chính xác
+17	Handled event notice: 
+18	counter

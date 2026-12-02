@@ -1,0 +1,4 @@
+0	/effect.av
+1	tuyet
+2	cobay
+3	/effect.av

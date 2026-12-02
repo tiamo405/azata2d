@@ -1,0 +1,24 @@
+arguments [[vn.lapro.GameMidlet]]
+	  org.microemu.app.Main.main(Main.java:1031)
+notifyDestroyed
+	  org.microemu.app.Common.notifyDestroyed(Common.java:182)
+Message: info: MIDlet requests that the device handle the following URL: Không thể lấy dữ liệu, auto không thể dùng được!
+	  org.microemu.app.Main$1$1.run(Main.java:208)
+destroyMIDletContext
+	  org.microemu.app.Common.destroyMIDletContext(Common.java:189)
+wait thread [MIDletThread-0] end
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:142)
+MIDlet thread [MIDletThread-0] still running
+	at java.base@17.0.21.0.3/java.lang.Object.wait(Native Method)
+	at java.base@17.0.21.0.3/java.lang.Object.wait(Object.java:338)
+	at app//org.microemu.device.ui.EventDispatcher.serviceRepaints(EventDispatcher.java:155)
+	at app//javax.microedition.lcdui.Display.serviceRepaints(Display.java:603)
+	at app//javax.microedition.lcdui.Canvas.serviceRepaints(Canvas.java:167)
+	at vn.lapro.vo.run(Unknown Source)
+	at java.base@17.0.21.0.3/java.lang.Thread.run(Thread.java:840)
+	at app//org.microemu.app.util.MIDletThread.run(MIDletThread.java:99)
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:151)
+this thread [MIDletThread-0] was created from vn.lapro.vo.J(Unknown Source)
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:153)
+all 2 thread(s) finished
+	  org.microemu.app.util.MIDletThread.terminateThreads(MIDletThread.java:162)

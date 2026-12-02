@@ -1,0 +1,36 @@
+0	Oscar's Grind
+1	streak
+2	stop
+3	Paroli
+4	money
+5	money
+6	bet
+7	taixiu_config
+8	rounds
+9	take
+10	rounds
+11	take
+12	Bẻ liên tục
+13	Theo cầu bệt
+14	D'Alembert
+15	Cố định Tài
+16	Gấp thếp (x2)
+17	side
+18	Theo cửa đông
+19	Fibonacci
+20	stop
+21	taixiu_config
+22	Lặp cửa cuối
+23	bet
+24	Cầu 1-1
+25	mult
+26	streak
+27	Labouchere
+28	side
+29	Theo cửa ít
+30	Theo cầu ngắn
+31	1-3-2-6
+32	mult
+33	Cố định Xỉu
+34	Bẻ cầu bệt
+35	Cố định

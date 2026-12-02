@@ -1,0 +1,11 @@
+0	...
+1	Thời gian sống: 
+2	Chăm farm nè!
+3	quick-buy-products
+4	Mình chăm farm xong rồi nè
+5	daily-report
+6	Đang mua 
+7	quick-care
+8	Đang bán vật nuôi..
+9	 ngày
+10	Đang vào nông trại..

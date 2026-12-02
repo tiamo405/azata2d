@@ -1,0 +1,8 @@
+0	Cài đặt Auto Nâng Cấp
+1	Đã lưu cài đặt
+2	delay
+3	Delay hit
+4	Đổi X5
+5	changeX5
+6	ms
+7	Lưu ý

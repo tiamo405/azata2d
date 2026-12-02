@@ -1,0 +1,4 @@
+0	Đang auto bán kim cương xanh. Có muốn dừng bán luôn không?
+1	Đang auto bán ngọc huyền bí. Có muốn dừng bán luôn không?
+2	Đã hết thời gian bán đá
+3	tho.kim.hoan

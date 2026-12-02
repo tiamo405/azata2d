@@ -1,0 +1,5 @@
+0	input buffer too short
+1	output buffer too short
+2	invalid parameter passed to AES init - 
+3	Key length not 128/192/256 bits.
+4	AES engine not initialised

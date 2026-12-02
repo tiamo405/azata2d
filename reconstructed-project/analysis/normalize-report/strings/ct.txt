@@ -1,0 +1,5 @@
+0	Đang tưới nước...
+1	Có lỗi xảy ra.
+2	Có lỗi xảy ra.
+3	Đã chăm sóc xong!
+4	Đã tưới nước xong!

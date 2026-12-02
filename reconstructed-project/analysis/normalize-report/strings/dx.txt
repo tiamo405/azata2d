@@ -1,0 +1,6 @@
+0	từ cấp 
+1	cấp 
+2	Bạn có muốn nâng cấp rương nhà từ
+3	ỗi đọc dữ liệu
+4	bạn đăng nhập vào thành phố
+5	Để nâng cấp lên rương cấp

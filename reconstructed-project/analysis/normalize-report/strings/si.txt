@@ -1,0 +1,10 @@
+0	plantList
+1	cookList
+2	stockpile
+3	fishList
+4	buyFish
+5	plant
+6	cook
+7	buyAnimals
+8	animalList
+9	threshold

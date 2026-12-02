@@ -1,0 +1,30 @@
+0	fishList
+1	plantList
+2	Ngưỡng tích trữ (áp dụng tất cả)
+3	Nấu ăn
+4	Tích nông sản
+5	Cây trồng (id:số lượng,...)
+6	fishList
+7	animalList
+8	buyAnimals
+9	cook
+10	buyFish
+11	plant
+12	buyAnimals
+13	plant
+14	cook
+15	cookList
+16	cookList
+17	Trồng cây
+18	threshold
+19	plantList
+20	Đã lưu cài đặt
+21	buyFish
+22	Cá (id:số lượng,...)
+23	stockpile
+24	Hồ cá
+25	animalList
+26	Món ăn (id:số lượng...)
+27	Mua vật nuôi
+28	Vật nuôi (id:số lượng,...)
+29	Cài đặt Auto farm

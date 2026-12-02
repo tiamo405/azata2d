@@ -1,0 +1,8 @@
+0	listacc
+1	lastUsed
+2	user
+3	listacc
+4	pass
+5	lastUsed
+6	user
+7	pass

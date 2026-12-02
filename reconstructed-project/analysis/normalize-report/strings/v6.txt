@@ -1,0 +1,2 @@
+0	spinMode
+1	spinAngle

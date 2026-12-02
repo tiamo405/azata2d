@@ -1,0 +1,5 @@
+0	Tiền thuế: 
+1	Tiền nhận được: 
+2	Tiền cược: 
+3	Thú đua chiến thắng
+4	Tiền ăn: 

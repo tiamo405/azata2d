@@ -1,0 +1,7 @@
+0	dropNhb
+1	delNhb
+2	interval
+3	dropKcx
+4	autosell
+5	delKcx
+6	resetTimer

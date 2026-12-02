@@ -1,0 +1,35 @@
+0	Đang chạy Auto Farm
+1	Cài đặt Auto farm
+2	Đang dừng
+3	Đang chạy Auto KC
+4	Auto câu cá
+5	Trạng thái: 
+6	Auto chăm farm
+7	delay
+8	love
+9	delay
+10	Cài đặt Auto câu cá
+11	Lưu ý
+12	Đang chạy Auto Fish
+13	idleDim
+14	Cài đặt chi tiết
+15	Auto luyện rồng
+16	dragon
+17	report
+18	Farm
+19	egg
+20	Cài đặt Auto kim cương
+21	Tối màn hình khi rảnh
+22	farm
+23	farm
+24	Auto thu tim
+25	auto_config
+26	mode
+27	Auto ấp trứng
+28	Auto báo danh nông trại
+29	Auto KC
+30	Cài đặt Auto
+31	Tự về nông trại sau
+32	Mode
+33	Hãy chọn Auto kim cương hoặc Auto câu cá trước
+34	Tắt

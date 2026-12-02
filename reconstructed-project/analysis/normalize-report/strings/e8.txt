@@ -1,0 +1,4 @@
+0	Tắt nhập số lượng
+1	Mua tất cả vé số
+2	Bật nhập số lượng
+3	Vé Số

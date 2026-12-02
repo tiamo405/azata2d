@@ -1,0 +1,16 @@
+0	s0
+1	/wedding.png
+2	/effect.av
+3	/a.clazz
+4	/data/data
+5	thoat
+6	chu hon
+7	/data.png
+8	focus
+9	/tileDuaXe.png
+10	/data/h
+11	thoat
+12	/bg.av
+13	index: 
+14	focus
+15	den

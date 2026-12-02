@@ -1,0 +1,8 @@
+0	Chọn
+1	Tả
+2	/on/p.on
+3	Bắt đầu tả
+4	Tả
+5	Chọn lại
+6	Đặt
+7	Xong

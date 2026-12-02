@@ -1,0 +1,4 @@
+0	Có lỗi xảy ra!
+1	message
+2	_getPeriodCaptcha
+3	Kết nối thất bại hãy kiểm tra lại internet

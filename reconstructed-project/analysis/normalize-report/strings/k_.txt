@@ -1,0 +1,3 @@
+0	Cài đặt
+1	Dịch vụ
+2	 Auto

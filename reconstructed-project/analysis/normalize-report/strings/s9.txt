@@ -1,0 +1,42 @@
+0	%. 
+1	: 
+2	friendlist
+3	Đã câu được một em cá!
+4	 vĩnh viễn
+5	money: 
+6	   
+7	    
+8	. 
+9	inGameNoti
+10	Cá
+11	Avatar 2X bản quyền thuộc về Teamobi, được mod lại bởi Trần Đức Huy và chia sẽ miễn phí tại http://lapro.vn.
+12	2.5.8
+13	cá mập
+14	CUSTOM_TAB111: 
+15	$. Level: 
+16	DROP_PART: 
+17	cmd: 
+18	admin
+19	   
+20	: 
+21	nhập mã pin
+22	aaaaaa: 
+23	CUSTOM_TAB: 
+24	\ngửi 6020
+25	null
+26	Chúc mừng bạn đã quay trúng vật phẩm 
+27	You have activated the premium license
+28	inGameNoti
+29	size item: 
+30	OPEN_SHOP: 
+31	Tên khoản có thể đăng ký\nCú pháp đăng ký:\n
+32	Vật phẩm ẩn
+33	. 
+34	  
+35	xeng
+36	home container 
+37	\nSố lần quay: 
+38	6020
+39	    
+40	readMapItemaaaa: 
+41	microedition.platform

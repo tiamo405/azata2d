@@ -1,0 +1,5 @@
+0	captcha
+1	k5NZbgYM1FCYJfFzBqkWiuRIpKQ2rWgb
+2	status
+3	message
+4	Không thể lấy dữ liệu captcha

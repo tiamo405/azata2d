@@ -1,0 +1,5 @@
+0	buyFish
+1	buyAnimals
+2	plant
+3	cook
+4	stockpile

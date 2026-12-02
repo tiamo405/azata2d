@@ -1,0 +1,4 @@
+0	Đã 
+1	 hành động trao đổi với số lượng.
+2	Bật
+3	Tắt

@@ -1,0 +1,4 @@
+0	UTF-8
+1	LAPRO
+2	UTF-8
+3	LAPRO

@@ -1,0 +1,2 @@
+0	Giá trị không hợp lệ!
+1	Số lượng bạn nhập quá nhiều! Hãy nhập ít hơn 100
