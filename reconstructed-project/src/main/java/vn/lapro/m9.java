@@ -915,9 +915,10 @@ public final class m9 {
         for (int var14 = 0; var14 < var10; var14++) {
             for (int var19 = var11; var19 < var9; var19++) {
                 short var21;
-                if ((var21 = d_shortArr[var14 * h_short + var19]) != -1) {
-                    int var8 = var21 / C.b_int;
-                    C.h(var8, var21 % C.b_int, var19 * z_int * _9.j_int, var14 * z_int * _9.j_int, var1);
+                t tiles = C; // disconnect thread (d9.X) may null C mid-paint
+                if (tiles != null && (var21 = d_shortArr[var14 * h_short + var19]) != -1) {
+                    int var8 = var21 / tiles.b_int;
+                    tiles.h(var8, var21 % tiles.b_int, var19 * z_int * _9.j_int, var14 * z_int * _9.j_int, var1);
                 }
             }
         }
