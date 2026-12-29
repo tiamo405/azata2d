@@ -1,0 +1,9 @@
+body { margin: 0; height: 100dvh; display: flex; flex-direction: column; background: #15181d; color: #dde2ea; font: 15px system-ui, sans-serif; }
+button, input { font: inherit; color: inherit; background: #2a303a; border: 1px solid #485160; border-radius: 6px; padding: 8px 12px; }
+button { cursor: pointer; user-select: none; }
+button:active { background: #485160; }
+canvas { display: block; touch-action: none; image-rendering: pixelated; }
+#controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; padding: 6px; }
+#controls button { touch-action: none; }
+#controls form { display: flex; gap: 6px; }
+#controls input { min-width: 0; width: 170px; }

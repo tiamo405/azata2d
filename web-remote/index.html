@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avatar - điều khiển từ xa</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  body { align-items: center; }
+  canvas { flex: 1; min-height: 0; width: 100%; object-fit: contain; }
+  #status { min-height: 1.3em; }
+  #status.lost { color: #ff8f7a; }
+</style>
+<div id="status" role="status">Đang kết nối…</div>
+<canvas id="screen" tabindex="0" aria-label="Màn hình game"></canvas>
+<div id="controls"></div>
+<script src="game.js"></script>
+<script>
+const canvas = document.getElementById('screen'), status_ = document.getElementById('status');
+const show = (text, lost) => { status_.textContent = text; status_.className = lost ? 'lost' : ''; };
+const control = gameControl(canvas, 'input', e => show(e, true));
+gameKeys(() => control);
+(async function watch() {
+  let version = '';
+  for (;;) {
+    try {
+      const r = await fetch('frame?' + version, { signal: AbortSignal.timeout(15000) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      if (r.status === 200) { await gameDraw(canvas, await r.blob()); version = r.headers.get('X-Version'); }
+      show('Đã kết nối');
+    } catch (e) {
+      show('Mất kết nối, đang thử lại… (' + e.message + ')', true);
+      await wait(1000);
+    }
+  }
+})();
+</script>
+</html>

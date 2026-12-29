@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đăng nhập - Avatar</title>
+<style>
+  /* the colours of the game's own login screen: sky, grass, earth and teal dialog */
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100dvh; display: grid; grid-template-columns: minmax(0, 360px); place-content: center; padding: 20px; font: 16px/1.4 system-ui, sans-serif; color: #0b434a;
+         background: linear-gradient(#58b9f2 0, #bfe6fb 58%, #5aa63c 58%, #3f8a2c 76%, #a89c55 76%, #96884a 100%) fixed; }
+  main { background: #86d3c9; border: 3px solid #2c6267; border-radius: 14px; box-shadow: inset 0 0 0 3px #5b9f9c; padding: 26px 24px 24px; }
+  h1 { margin: 0 0 2px; font-size: 25px; line-height: 1.2; }
+  p { margin: 0 0 18px; }
+  label { display: block; font-weight: 600; margin: 14px 0 5px; }
+  .field { display: flex; }
+  input { flex: 1; min-width: 0; font: inherit; color: #06282d; background: #f2fbf8; border: 2px solid #2c6267; border-radius: 7px; padding: 10px 12px; }
+  .field input:not(:last-child) { border-radius: 7px 0 0 7px; border-right: 0; }
+  button { font: inherit; font-weight: 600; cursor: pointer; border: 2px solid #2c6267; border-radius: 7px; padding: 10px 14px; }
+  #show { background: #cdeee7; color: #0b434a; border-radius: 0 7px 7px 0; min-width: 66px; }
+  #go { width: 100%; margin-top: 22px; background: #0f5a60; color: #fff; }
+  #go:hover { background: #0b474c; }
+  #go:disabled { opacity: .65; cursor: default; }
+  .field input:focus-visible { position: relative; z-index: 1; }
+  :focus-visible { outline: 3px solid #fff; outline-offset: 1px; }
+  #error { margin: 16px 0 0; padding: 9px 12px; border-radius: 7px; background: #fff1ee; color: #96200c; }
+  #error:empty { display: none; }
+</style>
+<main>
+  <h1>Avatar</h1>
+  <p>Đăng nhập để xem và điều khiển game.</p>
+  <form id="form" method="post">
+    <label for="user">Tài khoản</label>
+    <div class="field"><input id="user" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required autofocus></div>
+    <label for="pass">Mật khẩu</label>
+    <div class="field"><input id="pass" name="password" type="password" autocomplete="current-password" required><button id="show" type="button" aria-label="Hiện mật khẩu">Hiện</button></div>
+    <button id="go">Đăng nhập</button>
+    <div id="error" role="alert"></div>
+  </form>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+$('show').onclick = () => {
+  const hidden = $('pass').type === 'password';
+  $('pass').type = hidden ? 'text' : 'password';
+  $('show').textContent = hidden ? 'Ẩn' : 'Hiện';
+  $('show').setAttribute('aria-label', hidden ? 'Ẩn mật khẩu' : 'Hiện mật khẩu');
+};
+$('form').onsubmit = async e => {
+  e.preventDefault();
+  $('go').disabled = true;
+  $('error').textContent = '';
+  try {
+    const r = await fetch('/login', { method: 'POST', headers: { 'X-Web-Remote': '1' }, body: $('user').value.trim() + '\n' + $('pass').value });
+    if (r.ok) return location.replace('/');
+    $('error').textContent = r.status === 401 ? 'Sai tài khoản hoặc mật khẩu.'
+      : r.status === 429 ? 'Sai quá 5 lần. Hãy đợi 15 phút rồi thử lại.' : 'Máy chủ báo lỗi (HTTP ' + r.status + '). Hãy thử lại.';
+    if (r.status === 401) $('pass').select();
+  } catch { $('error').textContent = 'Không kết nối được tới máy chủ. Hãy kiểm tra mạng rồi thử lại.'; }
+  $('go').disabled = false;
+};
+</script>
+</html>

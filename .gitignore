@@ -9,3 +9,7 @@ reconstructed-project/target/*
 !captcha-ocr-service/samples/real/*.png
 !captcha-ocr-service/samples/real/labels.csv
 !captcha-ocr-service/tests/data/*.png
+web-remote/build/
+web-remote/password.txt
+web-remote/tabs/
+web-remote/login.txt

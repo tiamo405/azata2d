@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avatar - các tài khoản</title>
+<link rel="stylesheet" href="style.css">
+<style>
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 6px; border-bottom: 1px solid #485160; }
+  header form { display: flex; gap: 6px; }
+  header form input { width: 120px; min-width: 0; }
+  #stopped { display: contents; }
+  #stopped button { color: #a9b3c1; border-style: dashed; }
+  #size { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+  #size input { width: 130px; padding: 0; accent-color: #46a58c; }
+  #error { color: #ff8f7a; padding: 4px 8px; }
+  #error:empty { display: none; }
+  main { flex: 1; min-height: 0; overflow: auto; display: flex; flex-wrap: wrap; justify-content: center; align-content: flex-start; gap: 8px; padding: 8px; }
+  .tile { width: var(--w); border: 2px solid #363d49; border-radius: 6px; overflow: hidden; align-self: flex-start; }
+  .tile.selected { border-color: #46a58c; }
+  .tile div { display: flex; align-items: center; gap: 6px; padding-left: 7px; background: #20252d; font-size: 13px; }
+  .tile.selected div { background: #2f6f5e; }
+  .tile b { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tile div button { background: none; border: 0; padding: 5px 9px; }
+  .tile canvas { width: 100%; }
+  .small canvas { image-rendering: auto; }
+  #empty { margin: auto; padding: 20px; max-width: 34ch; text-align: center; line-height: 1.5; color: #b4bdca; }
+  footer { border-top: 1px solid #485160; }
+  #who { text-align: center; padding-top: 5px; font-size: 13px; color: #b4bdca; }
+</style>
+<header>
+  <form id="add"><input name="n" required maxlength="20" pattern="[A-Za-z0-9_\-]+" title="Chữ không dấu, số, _ và -" autocomplete="off" aria-label="Tên tab mới" placeholder="Tên tab mới"><button>+ Thêm</button></form>
+  <nav id="stopped" aria-label="Các tab đang tắt"></nav>
+  <label id="size">Cỡ <input type="range" min="120" max="720" step="20"></label>
+  <button id="logout">Đăng xuất</button>
+</header>
+<div id="error" role="alert"></div>
+<main id="games"><p id="empty" hidden></p></main>
+<footer hidden><div id="who" role="status"></div><div id="controls"></div></footer>
+<script src="game.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const tiles = new Map();  // name -> { box, canvas, fps, frames, control }
+let selected = null, stream = null, lost = false;
+
+const fail = text => { $('error').textContent = text; };
+gameKeys(() => tiles.get(selected)?.control);
+
+function button(text, label, onclick) {
+  const b = document.createElement('button');
+  b.textContent = text; b.title = label; b.setAttribute('aria-label', label); b.onclick = onclick;
+  return b;
+}
+function select(name) {
+  if (name === selected) return;
+  tiles.get(selected)?.control.releaseAll();
+  selected = name;
+  tiles.forEach((t, n) => t.box.classList.toggle('selected', n === name));
+  $('who').textContent = name ? 'Phím và chữ gửi vào: ' + name : '';
+}
+function addTile(name, canClose) {
+  const box = document.createElement('section'), bar = document.createElement('div'), title = document.createElement('b');
+  const fps = document.createElement('span'), canvas = document.createElement('canvas');
+  box.className = 'tile';
+  title.textContent = name;
+  canvas.width = 240; canvas.height = 320; canvas.tabIndex = 0;
+  canvas.setAttribute('aria-label', 'Màn hình game ' + name);
+  bar.append(title, fps);
+  if (canClose) bar.append(button('✕', 'Tắt ' + name, () => {
+    if (confirm('Tắt game ở tab ' + name + '? Tài khoản đã lưu vẫn còn.')) change('close ' + name);
+  }));
+  box.append(bar, canvas);
+  box.addEventListener('pointerdown', () => select(name));
+  canvas.addEventListener('focus', () => select(name));
+  $('games').append(box);
+  tiles.set(name, { box, canvas, fps, frames: 0, control: gameControl(canvas, '/t/' + name + '/input',
+    e => { fail(e); setTimeout(() => fail(''), 5000); }) });
+}
+
+async function refresh() {
+  let list;
+  try {
+    const r = await fetch('/tabs', { signal: AbortSignal.timeout(10000) });
+    if (r.status === 401) return location.replace('/login');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    list = (await r.text()).split('\n').filter(Boolean).map(l => l.split(' '));
+    if (lost) fail('');
+    lost = false;
+  } catch (e) { lost = true; return fail('Mất kết nối tới máy chủ, đang thử lại… (' + e.message + ')'); }
+  const running = list.filter(([state]) => state !== 'stopped'), before = [...tiles.keys()].join();
+  for (const [name, t] of tiles) if (!running.some(([, n]) => n === name)) { t.box.remove(); tiles.delete(name); }
+  for (const [state, name] of running) if (!tiles.has(name)) addTile(name, state === 'running');
+  if (!tiles.has(selected)) select(tiles.size ? tiles.keys().next().value : null);
+  $('stopped').replaceChildren(...list.filter(([state]) => state === 'stopped')
+    .map(([, name]) => button('▶ ' + name, 'Mở lại ' + name, () => change('open ' + name, name))));
+  document.querySelector('footer').hidden = !tiles.size;
+  $('empty').hidden = tiles.size > 0;
+  $('empty').textContent = list.length ? 'Các tab đang tắt. Bấm tên tab ở trên để mở lại.'
+    : 'Chưa có tab nào. Đặt tên rồi bấm + Thêm, mỗi tab chạy một tài khoản game.';
+  if ([...tiles.keys()].join() !== before) stream?.abort();  // reconnect with the new set of games
+}
+async function change(body, show) {
+  let error = '';
+  try {
+    const r = await fetch('/tabs', { method: 'POST', headers: { 'X-Web-Remote': '1' }, body });
+    if (!r.ok) error = await r.text() || 'HTTP ' + r.status;
+  } catch (e) { error = e.message; }
+  await refresh();
+  fail(error);
+  if (!error && show) select(show);
+  return !error;
+}
+
+/** One connection carries the screens of all games, so many games do not use up the browser's connections. */
+async function watch() {
+  for (;;) {
+    if (!tiles.size || document.hidden) { await wait(300); continue; }
+    const mine = stream = new AbortController();
+    let silent;
+    try {
+      const r = await fetch('/stream?' + [...tiles.keys()].join(), { signal: mine.signal });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const reader = r.body.getReader();
+      let buf = new Uint8Array(0), fastest = Infinity;
+      for (;;) {
+        clearTimeout(silent);
+        silent = setTimeout(() => mine.abort(), 15000);  // the server writes at least every 5 s
+        const { done, value } = await reader.read();
+        if (done) break;
+        const joined = new Uint8Array(buf.length + value.length);
+        joined.set(buf); joined.set(value, buf.length);
+        buf = joined;
+        // frame: name length (1 byte), name, server ms (4), PNG length (4), PNG
+        while (buf.length) {
+          const head = 1 + buf[0];
+          if (buf.length < head + 8) break;
+          const view = new DataView(buf.buffer, buf.byteOffset + head, 8), size = view.getUint32(4);
+          if (buf.length < head + 8 + size) break;
+          const tile = tiles.get(new TextDecoder().decode(buf.subarray(1, head)));
+          if (size && tile) { tile.frames++; await gameDraw(tile.canvas, new Blob([buf.subarray(head + 8, head + 8 + size)])); }
+          const age = performance.now() - view.getUint32(0);
+          fastest = Math.min(fastest, age);
+          if (age - fastest > 1500) mine.abort();  // slow network has queued old frames: skip to the present
+          buf = buf.subarray(head + 8 + size);
+        }
+      }
+    } catch (e) { if (!mine.signal.aborted) await wait(1000); }
+    clearTimeout(silent);
+    mine.abort();
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.hidden) stream?.abort(); });
+setInterval(() => tiles.forEach(t => { t.fps.textContent = Math.round(t.frames / 2) + ' fps'; t.frames = 0; }), 2000);
+
+const size = document.querySelector('#size input');
+size.value = localStorage.size || (innerWidth < 520 ? Math.floor((innerWidth - 30) / 40) * 20 : 240);
+(size.oninput = () => {
+  $('games').style.setProperty('--w', size.value + 'px');
+  $('games').classList.toggle('small', size.value * devicePixelRatio < 240);  // pixelated drops lines when shrinking
+  localStorage.size = size.value;
+})();
+$('add').onsubmit = async e => { e.preventDefault(); const n = e.target.n; if (await change('open ' + n.value, n.value)) n.value = ''; };
+$('logout').onclick = async () => {
+  await fetch('/logout', { method: 'POST', headers: { 'X-Web-Remote': '1' } }).catch(() => {});
+  location.replace('/login');
+};
+refresh();
+setInterval(refresh, 5000);
+watch();
+</script>
+</html>
