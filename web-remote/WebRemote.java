@@ -21,7 +21,9 @@ import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.util.Arrays;
 import java.util.Map;
+import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Executors;
+import java.util.concurrent.FutureTask;
 import javax.imageio.ImageIO;
 import javax.swing.SwingUtilities;
 import org.microemu.app.ui.swing.SwingDeviceComponent;
@@ -43,8 +45,22 @@ public class WebRemote {
     public static void agentmain(String args) throws IOException {
         String[] a = args.split(",", 2);
         ImageIO.setUseCache(false);
-        serve(Integer.parseInt(a[0]), basic(a[1]), Map.of(
-                "/", page("/index.html"), "/game.js", page("/game.js"), "/style.css", page("/style.css"), "/frame", WebRemote::frame, "/input", WebRemote::input));
+        Authenticator auth = basic(a[1]);
+        Map<String, HttpHandler> routes = Map.of(
+                "/", page("/index.html"), "/game.js", page("/game.js"), "/style.css", page("/style.css"), "/frame", WebRemote::frame, "/input", WebRemote::input);
+        // the server's thread inherits "daemon": otherwise it keeps an emulator that failed to start alive, as a black tab
+        FutureTask<Void> start = new FutureTask<>(() -> {
+            serve(Integer.parseInt(a[0]), auth, routes);
+            return null;
+        });
+        Thread t = new Thread(start, "web-remote-start");
+        t.setDaemon(true);
+        t.start();
+        try {
+            start.get();
+        } catch (InterruptedException | ExecutionException e) {
+            throw new IOException(e);
+        }
     }
 
     static void serve(int port, Authenticator auth, Map<String, HttpHandler> routes) throws IOException {

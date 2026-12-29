@@ -10,6 +10,16 @@ Chỉ dùng JDK 17, không sửa client game. Người điều khiển chỉ ch�
 ./test.sh                                 # tự kiểm tra trên emulator tạm, không mạng
 ```
 
+**Máy mới clone về** (Ubuntu/Debian), thiếu một trong các thứ này thì `hub` báo lỗi ngay khi chạy:
+
+```bash
+sudo apt install openjdk-17-jdk xvfb   # không dùng bản openjdk-17-jdk-headless: game không mở được cửa sổ
+./reconstructed-project/build.sh
+./web-remote/web-remote.sh hub 8780
+```
+
+Tab mới hiện màn "Launcher" nền trắng, bấm **Start** để vào game. Tab tự tắt hoặc không có hình: xem `web-remote/tabs/<tên>/log.txt`.
+
 - Mỗi emulator một port. Agent gắn vào sẽ ở đó tới khi tắt emulator; đổi code thì phải mở lại emulator.
 - **Trang hub** đăng nhập bằng tài khoản trong `login.txt` (một dòng `tài_khoản mật_khẩu`, mật khẩu tối thiểu 8 ký tự, không commit).
   Đổi xong phải chạy lại hub. Đăng nhập giữ 7 ngày hoặc tới khi hub khởi động lại; sai 5 lần thì địa chỉ đó bị khoá 15 phút.

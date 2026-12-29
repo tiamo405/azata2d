@@ -40,6 +40,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const tiles = new Map();  // name -> { box, canvas, fps, frames, control }
+const closing = new Set();  // tabs this page asked to close
 let selected = null, stream = null, lost = false;
 
 const fail = text => { $('error').textContent = text; };
@@ -66,7 +67,7 @@ function addTile(name, canClose) {
   canvas.setAttribute('aria-label', 'Màn hình game ' + name);
   bar.append(title, fps);
   if (canClose) bar.append(button('✕', 'Tắt ' + name, () => {
-    if (confirm('Tắt game ở tab ' + name + '? Tài khoản đã lưu vẫn còn.')) change('close ' + name);
+    if (confirm('Tắt game ở tab ' + name + '? Tài khoản đã lưu vẫn còn.')) { closing.add(name); change('close ' + name); }
   }));
   box.append(bar, canvas);
   box.addEventListener('pointerdown', () => select(name));
@@ -87,7 +88,10 @@ async function refresh() {
     lost = false;
   } catch (e) { lost = true; return fail('Mất kết nối tới máy chủ, đang thử lại… (' + e.message + ')'); }
   const running = list.filter(([state]) => state !== 'stopped'), before = [...tiles.keys()].join();
-  for (const [name, t] of tiles) if (!running.some(([, n]) => n === name)) { t.box.remove(); tiles.delete(name); }
+  for (const [name, t] of tiles) if (!running.some(([, n]) => n === name)) {
+    t.box.remove(); tiles.delete(name);
+    if (!closing.delete(name)) fail('Game ở tab ' + name + ' đã tắt. Nếu không ai bấm ✕, xem lỗi trong web-remote/tabs/' + name + '/log.txt trên máy chủ.');
+  }
   for (const [state, name] of running) if (!tiles.has(name)) addTile(name, state === 'running');
   if (!tiles.has(selected)) select(tiles.size ? tiles.keys().next().value : null);
   $('stopped').replaceChildren(...list.filter(([state]) => state === 'stopped')

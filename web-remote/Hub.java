@@ -136,7 +136,7 @@ public class Hub {
                 "-nolisten", "tcp").redirectError(ProcessBuilder.Redirect.DISCARD).start();
         ProcessBuilder b = new ProcessBuilder("setsid",
                 Path.of(System.getProperty("java.home"), "bin", "java").toString(),
-                "-Xmx400m", "-XX:+UseSerialGC", "-Duser.home=" + home,
+                "-Xmx400m", "-XX:+UseSerialGC", "-Dfile.encoding=UTF-8", "-Duser.home=" + home,  // the game reads its texts with the default charset
                 "-javaagent:" + agentJar + "=" + port + "," + passwordFile, "-jar", emulator, "file://" + game);
         b.environment().put("DISPLAY", ":" + x.inputReader().readLine());
         return new Tab(port, b.redirectErrorStream(true).redirectOutput(home.resolve("log.txt").toFile()).start().toHandle());

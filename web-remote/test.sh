@@ -34,6 +34,9 @@ unshare -rnm --kill-child --fork --pid --mount-proc bash -euo pipefail -c '
   echo "ok   no agent exception"
   expect 400 "$(code $A -H "X-Web-Remote: 1" -d "bogus 1" $U/input)" "unknown event"
 
+  expect 1 "$(timeout 20 java -Djava.awt.headless=true -Duser.home="$T" -javaagent:build/web-remote.jar=8791,"$T/pass" \
+    -jar ../Microemulator.jar "file://x.jar" > "$T/log" 2>&1; echo $?)" "an emulator that fails to start exits instead of staying as a black tab"
+
   hub() { java -Xmx128m -cp build/web-remote.jar:../Microemulator.jar Hub 8780 "$PWD/build/web-remote.jar" \
     "$(realpath ../Microemulator.jar)" "$(realpath ../reconstructed-project/build/AvatarLAPRO.jar)" "$T/pass" "$T/login" "$T/tabs" "$@" > "$T/log" 2>&1; }
   hub 8790 &

@@ -16,7 +16,7 @@ build() (
   cd "$HERE"
   [ -z "$(find ./*.java ./*.html ./*.js ./*.css -newer "$JAR" 2>&1)" ] && return
   mkdir -p build/classes
-  javac -J-Xmx512m -cp "$EMU" -d build/classes ./*.java
+  javac -J-Xmx512m -encoding UTF-8 -cp "$EMU" -d build/classes ./*.java
   printf 'Premain-Class: WebRemote\nAgent-Class: WebRemote\n' > build/manifest
   # replace by rename: a running game still has the old JAR open
   jar cfm "$JAR.new" build/manifest -C build/classes . index.html hub.html login.html game.js style.css && mv "$JAR.new" "$JAR"
@@ -27,9 +27,21 @@ password() {
   echo "password: see $PASS (any user name)"
 }
 
+# without these the emulator dies at once and its tab stays empty
+check() {
+  local lib missing
+  [ -f "$GAME" ] || { echo "missing $GAME: run reconstructed-project/build.sh first"; exit 1; }
+  lib="$(java -XshowSettings:properties -version 2>&1 | sed -n 's/^ *java\.home = //p')/lib/libawt_xawt.so"
+  [ -f "$lib" ] || { echo "this Java cannot open windows (headless build, no $lib). Ubuntu/Debian: sudo apt install openjdk-17-jdk"; exit 1; }
+  missing="$(ldd "$lib" | grep 'not found' | grep -v libjvm || true)"  # libjvm is already loaded by java
+  [ -z "$missing" ] || { echo "Java needs these system libraries to open windows:"; echo "$missing"; exit 1; }
+}
+
 case "${1:-}" in
   build) build ;;
   hub)
+    check
+    command -v Xvfb > /dev/null || { echo "missing Xvfb. Ubuntu/Debian: sudo apt install xvfb"; exit 1; }
     build; password > /dev/null
     umask 077  # the tab folders hold saved game logins
     [ -s "$LOGIN" ] || echo "admin $(random)" > "$LOGIN"
@@ -37,8 +49,8 @@ case "${1:-}" in
     exec java -Xmx128m -cp "$JAR:$EMU" Hub "${2:-8780}" "$JAR" "$EMU" "$GAME" "$PASS" "$LOGIN" "$HERE/tabs" "${@:3}" ;;
   start)
     GAME="$(realpath "${3:-$GAME}")"
-    build; password
-    exec java -javaagent:"$JAR=${2:-8790},$PASS" -jar "$EMU" "file://$GAME" ;;
+    check; build; password
+    exec java -Dfile.encoding=UTF-8 -javaagent:"$JAR=${2:-8790},$PASS" -jar "$EMU" "file://$GAME" ;;
   attach)
     if [ -z "${2:-}" ]; then
       echo "usage: web-remote.sh attach <pid> [port]. Running emulators (pid first):"
